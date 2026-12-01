@@ -3,3 +3,5 @@
 backups/
 local/db*.sql*
 local/debug.log
+.prueba-db-pass
+.prueba-acceso
