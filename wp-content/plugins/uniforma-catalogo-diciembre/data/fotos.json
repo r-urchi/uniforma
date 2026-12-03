@@ -1,0 +1,3752 @@
+{
+ "version": "1.0.0",
+ "batch": "2026-12",
+ "summary": {
+  "files": 188,
+  "products": 136,
+  "existing": 103,
+  "new": 33
+ },
+ "products": [
+  {
+   "key": "UNI-P129",
+   "sku": "UNI-P129",
+   "name": "Campera Trucker",
+   "names": [
+    "Campera Trucker"
+   ],
+   "slug": "campera-trucker",
+   "existing_id": 3266,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-campera-trucker-azul-frente.webp",
+     "sha256": "636d270656804c72ff9308be9231b3b1da3dbb56f7c500989915204ed58496ce",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.1"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P128",
+   "sku": "UNI-P128",
+   "name": "Chaleco Trucker",
+   "names": [
+    "Chaleco Trucker"
+   ],
+   "slug": "chaleco-trucker",
+   "existing_id": 3247,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-trucker-azul-frente.webp",
+     "sha256": "3834b7d4e19a104042c31fb3b651d617a413861fb095124c595aaff35e438459",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.2"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-mameluco-trucker",
+   "sku": "",
+   "name": "Mameluco Trucker",
+   "names": [
+    "Mameluco Trucker"
+   ],
+   "slug": "mameluco-trucker",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-mameluco-trucker-azul-frente.webp",
+     "sha256": "c1f2595a61431704b476196d60296cf84e6f00316ef0fb588dcb88e4e8b6c6b8",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.3"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-pantalon-trucker",
+   "sku": "",
+   "name": "Pantalón Trucker",
+   "names": [
+    "Pantalón Trucker"
+   ],
+   "slug": "pantalon-trucker",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "Producto nuevo (lista de precios: «Pantalón Trucker azul marino»). En noviembre esta foto no tenía nombre.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-trucker-azul-frente.webp",
+     "sha256": "1f1d108769436e7dcc6f8375093cc4f7c025d76c35aa31397ed7f9d8426f512f",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.4"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-campera-minero",
+   "sku": "",
+   "name": "Campera minero",
+   "names": [
+    "Campera minero"
+   ],
+   "slug": "campera-minero",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-campera-minero-negro-frente.webp",
+     "sha256": "ca3af8cd363661bee7d8811b246277a5c1b0f71faacf5ea28bfe0e8f157a050b",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Industria y Construcción p.5"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-campera-de-gabardina",
+   "sku": "",
+   "name": "Campera de gabardina",
+   "names": [
+    "Campera de gabardina"
+   ],
+   "slug": "campera-de-gabardina",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-campera-de-gabardina-azul-frente.webp",
+     "sha256": "22f85ad1d6f593a5f49d480b88a3f519125dfb1971289f296a820ceebf59b887",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.7"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-mameluco-de-gabardina",
+   "sku": "",
+   "name": "Mameluco de gabardina",
+   "names": [
+    "Mameluco de gabardina"
+   ],
+   "slug": "mameluco-de-gabardina",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-mameluco-de-gabardina-azul-frente.webp",
+     "sha256": "32afe201a66cb9c93ac4e721717ff36e0143462535dd0a610829bbbe8dbcc1dc",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.8"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-equipo-primera-piel-de-microfibra",
+   "sku": "",
+   "name": "Equipo primera piel de microfibra",
+   "names": [
+    "Equipo primera piel de microfibra"
+   ],
+   "slug": "equipo-primera-piel-de-microfibra",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-equipo-primera-piel-de-microfibra-negro-frente.webp",
+     "sha256": "ec78f7a5f64e899719ec77ba2800405939a26e7d083a67719981d52cc03908e6",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Industria y Construcción p.9"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-campera-soft-shell",
+   "sku": "",
+   "name": "Campera Soft Shell",
+   "names": [
+    "Campera Soft Shell"
+   ],
+   "slug": "campera-soft-shell",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-campera-soft-shell-azul-frente.webp",
+     "sha256": "083699345fd9448299e0549c2fd258fcf5851b9ac16fea7ea2e3d34d56cbd633",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.10"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-chaleco-soft-shell",
+   "sku": "",
+   "name": "Chaleco Soft Shell",
+   "names": [
+    "Chaleco Soft Shell"
+   ],
+   "slug": "chaleco-soft-shell",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-soft-shell-azul-frente.webp",
+     "sha256": "0b8be32787978e97807e1e9a3160a39f82805d9a19e779ca8486fc30c0078469",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.11"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-campera-soft-shell-mujer-aura",
+   "sku": "",
+   "name": "Campera Soft Shell mujer Aura",
+   "names": [
+    "Campera Soft Shell mujer Aura"
+   ],
+   "slug": "campera-soft-shell-mujer-aura",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-campera-soft-shell-mujer-aura-turquesa-frente.webp",
+     "sha256": "4e87445c88a73ab6c105cee1eedd8992ad2bd36daa27f89d65caa2a268f9d1ff",
+     "color": "Turquesa",
+     "color_slug": "turquesa",
+     "view": "frente",
+     "source": "Industria y Construcción p.12"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-chaleco-soft-shell-mujer-aura",
+   "sku": "",
+   "name": "Chaleco Soft Shell mujer Aura",
+   "names": [
+    "Chaleco Soft Shell mujer Aura"
+   ],
+   "slug": "chaleco-soft-shell-mujer-aura",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-soft-shell-mujer-aura-celeste-frente.webp",
+     "sha256": "a477538fb88ae42587f1cedc8eb09dd0de9a531c910802629a9728553e30bfa5",
+     "color": "Celeste",
+     "color_slug": "celeste",
+     "view": "frente",
+     "source": "Industria y Construcción p.13"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-campera-cire",
+   "sku": "",
+   "name": "Campera Cire",
+   "names": [
+    "Campera Cire"
+   ],
+   "slug": "campera-cire",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-campera-cire-azul-frente.webp",
+     "sha256": "4af96910a887e77e3a4c286377ac55dc7cfe02a9cde342c79b3b119e9468ed1f",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.14"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-chaleco-cire",
+   "sku": "",
+   "name": "Chaleco Cire",
+   "names": [
+    "Chaleco Cire"
+   ],
+   "slug": "chaleco-cire",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-cire-azul-frente.webp",
+     "sha256": "b0b504edf5055439f984fc6c2790acbac1a3a17959b9ba66eb6bfb34d7ac11ce",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.15"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-rompeviento-embalse",
+   "sku": "",
+   "name": "Rompeviento Embalse",
+   "names": [
+    "Rompeviento Embalse"
+   ],
+   "slug": "rompeviento-embalse",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-rompeviento-embalse-rojo-y-negro-frente.webp",
+     "sha256": "014ce2480aae921652616a6fb3dc65a23321cc15ddea42e04f78255379558af8",
+     "color": "Rojo y Negro",
+     "color_slug": "rojo-y-negro",
+     "view": "frente",
+     "source": "Industria y Construcción p.16"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-rompeviento-esquel",
+   "sku": "",
+   "name": "Rompeviento Esquel",
+   "names": [
+    "Rompeviento Esquel"
+   ],
+   "slug": "rompeviento-esquel",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-rompeviento-esquel-negro-frente.webp",
+     "sha256": "a0a5b3776166843d1789a1634d690eb67708aa854ec83be6469c1df0f17482e2",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Industria y Construcción p.17"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-rompeviento-bagual",
+   "sku": "",
+   "name": "Rompeviento Bagual",
+   "names": [
+    "Rompeviento Bagual"
+   ],
+   "slug": "rompeviento-bagual",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-rompeviento-bagual-gris-y-negro-frente.webp",
+     "sha256": "c90bafdb3820b9f3b3461173578a5324d5719a98da63b9bc2d21cf2afe0bf068",
+     "color": "Gris y Negro",
+     "color_slug": "gris-y-negro",
+     "view": "frente",
+     "source": "Industria y Construcción p.18"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P016",
+   "sku": "UNI-P016",
+   "name": "Buzo frizado cuello redondo",
+   "names": [
+    "Buzo frizado cuello redondo"
+   ],
+   "slug": "buzo-frizado-cuello-redondo",
+   "existing_id": 396,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-buzo-frizado-cuello-redondo-azul-frente.webp",
+     "sha256": "2a014e814f351b600d1bfb1139abaeb011fc0ff4149d18d3d90042308e50384f",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.19"
+    },
+    {
+     "filename": "uniforma-dic2026-buzo-frizado-cuello-redondo-beige-frente.webp",
+     "sha256": "05786be02d38dece0a312798d84e3fafea76d3d5e7b1ca9798d0e8c95d665810",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Comercio y Atención p.8"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P018",
+   "sku": "UNI-P018",
+   "name": "Buzo polar medio cierre",
+   "names": [
+    "Buzo polar medio cierre"
+   ],
+   "slug": "buzo-polar-medio-cierre",
+   "existing_id": 398,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-buzo-polar-medio-cierre-azul-frente.webp",
+     "sha256": "a89add0f0df2b0e6fd7b7c6a0babf52a1c54c2d2e8c89ae2b91493d73fc3597e",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.21"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P017",
+   "sku": "UNI-P017",
+   "name": "Campera polar unisex",
+   "names": [
+    "Campera polar unisex"
+   ],
+   "slug": "campera-polar-unisex",
+   "existing_id": 397,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-campera-polar-unisex-azul-frente.webp",
+     "sha256": "97febaef6bd51ff4eb93748bd3c185070e69213a0bab165b4f9a6420776c9c0a",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.22"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P020",
+   "sku": "UNI-P020",
+   "name": "Chaleco polar",
+   "names": [
+    "Chaleco polar"
+   ],
+   "slug": "chaleco-polar",
+   "existing_id": 400,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-polar-azul-frente.webp",
+     "sha256": "1cbe03440445838f9abe3e1add5f82171cb616f1b8f9e43144eef5a79e09aee7",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.23"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-campera-daract",
+   "sku": "",
+   "name": "Campera Daract",
+   "names": [
+    "Campera Daract"
+   ],
+   "slug": "campera-daract",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-campera-daract-gris-y-negro-frente.webp",
+     "sha256": "2eb5f4598e4be53819bac2f501007f9bc669f8a900b1c4f334d05a23f4f9abcd",
+     "color": "Gris y Negro",
+     "color_slug": "gris-y-negro",
+     "view": "frente",
+     "source": "Industria y Construcción p.24"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-camisa-de-trabajo",
+   "sku": "",
+   "name": "Camisa de trabajo",
+   "names": [
+    "Camisa de trabajo"
+   ],
+   "slug": "camisa-de-trabajo",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-de-trabajo-azul-frente.webp",
+     "sha256": "226e52fc24d19f07e2daac46ac5133da468b2c5debd5bd1b4674159500ee042c",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.25"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-pantalon-de-trabajo-clasico",
+   "sku": "",
+   "name": "Pantalón de trabajo clásico",
+   "names": [
+    "Pantalón de trabajo clásico"
+   ],
+   "slug": "pantalon-de-trabajo-clasico",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-trabajo-clasico-beige-frente.webp",
+     "sha256": "f7088b65bccf54362887a5f527945b65b8a169fda73b033d05dc125d7765c35f",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Industria y Construcción p.26"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P032",
+   "sku": "UNI-P032",
+   "name": "Pantalón cargo de trabajo rígido",
+   "names": [
+    "Pantalón cargo de trabajo rígido"
+   ],
+   "slug": "pantalon-cargo-de-trabajo-rigido",
+   "existing_id": 412,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-cargo-de-trabajo-rigido-beige-frente.webp",
+     "sha256": "32bb4116594f27e306f88b78c1719b88cc31e02e514191f0d6aa4b0e28bac033",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Industria y Construcción p.27"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-pantalon-de-trabajo-cargo-reforzado",
+   "sku": "",
+   "name": "Pantalón de trabajo cargo reforzado",
+   "names": [
+    "Pantalón de trabajo cargo reforzado"
+   ],
+   "slug": "pantalon-de-trabajo-cargo-reforzado",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-trabajo-cargo-reforzado-beige-frente.webp",
+     "sha256": "9b6974f44035b89c714c24c1fb2d224c15405b7be23e6077aa1c884c0d66658b",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Industria y Construcción p.30"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-bermuda-cargo",
+   "sku": "",
+   "name": "Bermuda cargo",
+   "names": [
+    "Bermuda cargo"
+   ],
+   "slug": "bermuda-cargo",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-bermuda-cargo-beige-frente.webp",
+     "sha256": "1aa6c234a4f6d2d93576800724a484a2c7d4fcad93a672f05db1e09a086974ad",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Industria y Construcción p.31"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-camisa-de-jean-de-trabajo",
+   "sku": "",
+   "name": "Camisa de jean de trabajo",
+   "names": [
+    "Camisa de jean de trabajo"
+   ],
+   "slug": "camisa-de-jean-de-trabajo",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-de-jean-de-trabajo-azul-frente.webp",
+     "sha256": "9fc6648f05a5f8c1f55c5b34649776585c57221b51191115777aece941ea9ab0",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.32"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-pantalon-jean-de-trabajo",
+   "sku": "",
+   "name": "Pantalón jean de trabajo",
+   "names": [
+    "Pantalón jean de trabajo"
+   ],
+   "slug": "pantalon-jean-de-trabajo",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-jean-de-trabajo-azul-frente.webp",
+     "sha256": "94ad1992057ea6c55b8f056477801f35a97f1649deedbdf0c9b25262894d0353",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Industria y Construcción p.33"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P117",
+   "sku": "UNI-P117",
+   "name": "Saco de hombre Milano",
+   "names": [
+    "Saco de hombre Milano"
+   ],
+   "slug": "saco-de-hombre-milano",
+   "existing_id": 3025,
+   "is_new": false,
+   "auto": true,
+   "note": "Conjunto saco + pantalón: la misma foto va en las dos fichas.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-hombre-milano-negro-frente.webp",
+     "sha256": "317f6cffe3a9dea1565c622ae56337a948d8b642ddc124568d64972a802a253b",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.1"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P116",
+   "sku": "UNI-P116",
+   "name": "Pantalón de hombre Milano",
+   "names": [
+    "Pantalón de hombre Milano"
+   ],
+   "slug": "pantalon-de-hombre-milano",
+   "existing_id": 3000,
+   "is_new": false,
+   "auto": true,
+   "note": "Conjunto saco + pantalón: la misma foto va en las dos fichas.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-hombre-milano-negro-frente.webp",
+     "sha256": "317f6cffe3a9dea1565c622ae56337a948d8b642ddc124568d64972a802a253b",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.1"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P143",
+   "sku": "UNI-P143",
+   "name": "Saco de hombre Milano talle especial",
+   "names": [
+    "Saco de hombre Milano talle especial"
+   ],
+   "slug": "saco-de-hombre-milano-talle-especial",
+   "existing_id": 3840,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-hombre-milano-talle-especial-negro-frente.webp",
+     "sha256": "859badb83f1f07bec84970ace8372cf6b62b8fb0b93c7ee6f81aadf7f27e7279",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.2"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P142",
+   "sku": "UNI-P142",
+   "name": "Pantalón de hombre Milano talle especial",
+   "names": [
+    "Pantalón de hombre Milano talle especial"
+   ],
+   "slug": "pantalon-de-hombre-milano-talle-especial",
+   "existing_id": 3823,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-hombre-milano-talle-especial-negro-frente.webp",
+     "sha256": "859badb83f1f07bec84970ace8372cf6b62b8fb0b93c7ee6f81aadf7f27e7279",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.2"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P145",
+   "sku": "UNI-P145",
+   "name": "Saco de hombre Turín",
+   "names": [
+    "Saco de hombre Turín"
+   ],
+   "slug": "saco-de-hombre-turin",
+   "existing_id": 3878,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-hombre-turin-azul-frente.webp",
+     "sha256": "424ade8203b03e44c7274486ddbae267456552f4af09edd62e3ba8ddffccc276",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.3"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P144",
+   "sku": "UNI-P144",
+   "name": "Pantalón de hombre Turín",
+   "names": [
+    "Pantalón de hombre Turín"
+   ],
+   "slug": "pantalon-de-hombre-turin",
+   "existing_id": 3857,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-hombre-turin-azul-frente.webp",
+     "sha256": "424ade8203b03e44c7274486ddbae267456552f4af09edd62e3ba8ddffccc276",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.3"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P147",
+   "sku": "UNI-P147",
+   "name": "Saco de hombre Turín talle especial",
+   "names": [
+    "Saco de hombre Turín talle especial"
+   ],
+   "slug": "saco-de-hombre-turin-talle-especial",
+   "existing_id": 3916,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-hombre-turin-talle-especial-negro-frente.webp",
+     "sha256": "aee0dfbf2726711abcfe03bc9c79a920d1e306bc8d70eb2bb4b5175f901b50a5",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.4"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P146",
+   "sku": "UNI-P146",
+   "name": "Pantalón de hombre Turín talle especial",
+   "names": [
+    "Pantalón de hombre Turín talle especial"
+   ],
+   "slug": "pantalon-de-hombre-turin-talle-especial",
+   "existing_id": 3899,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-hombre-turin-talle-especial-negro-frente.webp",
+     "sha256": "aee0dfbf2726711abcfe03bc9c79a920d1e306bc8d70eb2bb4b5175f901b50a5",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.4"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-saco-de-hombre-capri",
+   "sku": "",
+   "name": "Saco de hombre Capri",
+   "names": [
+    "Saco de hombre Capri"
+   ],
+   "slug": "saco-de-hombre-capri",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-hombre-capri-negro-frente.webp",
+     "sha256": "425990ec43785e16edc6281480bb2549768818e51879e008542e868c2516b660",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.5"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-pantalon-de-hombre-capri",
+   "sku": "",
+   "name": "Pantalón de hombre Capri",
+   "names": [
+    "Pantalón de hombre Capri"
+   ],
+   "slug": "pantalon-de-hombre-capri",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-hombre-capri-negro-frente.webp",
+     "sha256": "425990ec43785e16edc6281480bb2549768818e51879e008542e868c2516b660",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.5"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-saco-de-hombre-capri-talle-especial",
+   "sku": "",
+   "name": "Saco de hombre Capri talle especial",
+   "names": [
+    "Saco de hombre Capri talle especial"
+   ],
+   "slug": "saco-de-hombre-capri-talle-especial",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-hombre-capri-talle-especial-azul-frente.webp",
+     "sha256": "d48addd466a0ec77104e78aa20c7b3e60e827b6d6bf0e5d28a06a9c88006cc44",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.6"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-pantalon-de-hombre-capri-talle-especial",
+   "sku": "",
+   "name": "Pantalón de hombre Capri talle especial",
+   "names": [
+    "Pantalón de hombre Capri talle especial"
+   ],
+   "slug": "pantalon-de-hombre-capri-talle-especial",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-hombre-capri-talle-especial-azul-frente.webp",
+     "sha256": "d48addd466a0ec77104e78aa20c7b3e60e827b6d6bf0e5d28a06a9c88006cc44",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.6"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P119",
+   "sku": "UNI-P119",
+   "name": "Camisa clásica de hombre",
+   "names": [
+    "Camisa clásica de hombre"
+   ],
+   "slug": "camisa-clasica-de-hombre",
+   "existing_id": 3060,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-clasica-de-hombre-blanco-frente.webp",
+     "sha256": "68870c7d926457dd29f748744e41f556b1d54a4c62f38727a07f3e0c3d5ec6d8",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.7"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P120",
+   "sku": "UNI-P120",
+   "name": "Camisa clásica de hombre talle especial",
+   "names": [
+    "Camisa clásica de hombre talle especial"
+   ],
+   "slug": "camisa-clasica-de-hombre-talle-especial",
+   "existing_id": 3065,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-clasica-de-hombre-talle-especial-negro-frente.webp",
+     "sha256": "a297bbb05a061d02b30a3ec96b96152809e37beab9d56846edf5c838eb3968b6",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.8"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P149",
+   "sku": "UNI-P149",
+   "name": "Camisa entallada de hombre",
+   "names": [
+    "Camisa entallada de hombre"
+   ],
+   "slug": "camisa-entallada-de-hombre",
+   "existing_id": 4118,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-entallada-de-hombre-negro-frente.webp",
+     "sha256": "5382886bfd171117343d1c470c76762c6d68052663200557081354cf8645949f",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.9"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P118",
+   "sku": "UNI-P118",
+   "name": "Chaleco hombre",
+   "names": [
+    "Chaleco hombre"
+   ],
+   "slug": "chaleco-hombre",
+   "existing_id": 3047,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-hombre-negro-frente.webp",
+     "sha256": "359878c82237213f9dcb4f084d05fc16c4fc849d4b89be9377f8860eddbb17bd",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.10"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P148",
+   "sku": "UNI-P148",
+   "name": "Chaleco de hombre talle especial",
+   "names": [
+    "Chaleco de hombre talle especial"
+   ],
+   "slug": "chaleco-de-hombre-talle-especial",
+   "existing_id": 3943,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-de-hombre-talle-especial-azul-frente.webp",
+     "sha256": "41533bb9a43723023e6a0a37c4e354b8a1ff117cdc535ff979d12d6b79e7ce71",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.11"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P154",
+   "sku": "UNI-P154",
+   "name": "Zapato Mónaco",
+   "names": [
+    "Zapato Mónaco"
+   ],
+   "slug": "zapato-monaco",
+   "existing_id": 4203,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-zapato-monaco-negro-frente.webp",
+     "sha256": "0f26289841c4cccbabb0f023b75699b346d3fab4239a94b973a27259808536c7",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.12"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P155",
+   "sku": "UNI-P155",
+   "name": "Zapato Berlín",
+   "names": [
+    "Zapato Berlín"
+   ],
+   "slug": "zapato-berlin",
+   "existing_id": 4216,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-zapato-berlin-negro-frente.webp",
+     "sha256": "517856b161261d01e3295b11bf56523a9fa8e83ab9f400e908d62fbd1c2f79ca",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.13"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P156",
+   "sku": "UNI-P156",
+   "name": "Zapato Londres",
+   "names": [
+    "Zapato Londres"
+   ],
+   "slug": "zapato-londres",
+   "existing_id": 4229,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-zapato-londres-negro-frente.webp",
+     "sha256": "19bf84ba947d7dae78d310495d6d949cc6a116ec8379c77c8c6de4304289dd67",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.14"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P150",
+   "sku": "UNI-P150",
+   "name": "Sweater de hombre",
+   "names": [
+    "Sweater de hombre"
+   ],
+   "slug": "sweater-de-hombre",
+   "existing_id": 4161,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-sweater-de-hombre-negro-frente.webp",
+     "sha256": "98a97ff2eb08a1e41968f4e1533042a7001c64bf266e95173abc7b1cd9d98925",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.15"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P122",
+   "sku": "UNI-P122",
+   "name": "Sobretodo de paño de hombre",
+   "names": [
+    "Sobretodo de paño de hombre"
+   ],
+   "slug": "sobretodo-de-pano-de-hombre",
+   "existing_id": 3075,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-sobretodo-de-pano-de-hombre-negro-frente.webp",
+     "sha256": "8c3178704c1974795928e29b2c592bb82657dead35c54b8145d14b013fb52d22",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.16"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P151",
+   "sku": "UNI-P151",
+   "name": "Montgomery hombre",
+   "names": [
+    "Montgomery hombre"
+   ],
+   "slug": "montgomery-hombre",
+   "existing_id": 4183,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-montgomery-hombre-negro-frente.webp",
+     "sha256": "6c444cade132a0c2788fb40dcfb8953ae493ea0a9b2e50f832ba8ff3d0f1a48d",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.17"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P114",
+   "sku": "UNI-P114",
+   "name": "Saco de dama Mora",
+   "names": [
+    "Saco de dama Mora"
+   ],
+   "slug": "saco-de-dama-mora",
+   "existing_id": 2959,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-dama-mora-negro-frente.webp",
+     "sha256": "40044e4e035104e20d08f9406b63c80dea9b2eaf70e53df31e62b177cbfbdda3",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.18"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P112",
+   "sku": "UNI-P112",
+   "name": "Pantalón sastrero de dama Mora",
+   "names": [
+    "Pantalón sastrero de dama Mora"
+   ],
+   "slug": "pantalon-sastrero-de-dama-mora",
+   "existing_id": 2921,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-sastrero-de-dama-mora-negro-frente.webp",
+     "sha256": "40044e4e035104e20d08f9406b63c80dea9b2eaf70e53df31e62b177cbfbdda3",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.18"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P131",
+   "sku": "UNI-P131",
+   "name": "Saco de dama Mora talle especial",
+   "names": [
+    "Saco de dama Mora talle especial"
+   ],
+   "slug": "saco-de-dama-mora-talle-especial",
+   "existing_id": 3632,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-dama-mora-talle-especial-azul-frente.webp",
+     "sha256": "7d55ce3322bcd3f069327ebf79c45aa96421e4d32aed7e8a99c2135c854343be",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.19"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P130",
+   "sku": "UNI-P130",
+   "name": "Pantalón sastrero de dama Mora talle especial",
+   "names": [
+    "Pantalón sastrero de dama Mora talle especial"
+   ],
+   "slug": "pantalon-sastrero-de-dama-mora-talle-especial",
+   "existing_id": 3621,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-sastrero-de-dama-mora-talle-especial-azul-frente.webp",
+     "sha256": "7d55ce3322bcd3f069327ebf79c45aa96421e4d32aed7e8a99c2135c854343be",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.19"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P115",
+   "sku": "UNI-P115",
+   "name": "Falda",
+   "names": [
+    "Falda"
+   ],
+   "slug": "falda",
+   "existing_id": 2981,
+   "is_new": false,
+   "auto": true,
+   "note": "Conjunto Siena (saco + falda).",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-falda-negro-frente.webp",
+     "sha256": "1c171fbc38d42a0419be9fb32f42e2425fb53effa23443127ca7b92306d92cc5",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.20"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P132",
+   "sku": "UNI-P132",
+   "name": "Falda talle especial",
+   "names": [
+    "Falda talle especial"
+   ],
+   "slug": "falda-talle-especial",
+   "existing_id": 3657,
+   "is_new": false,
+   "auto": true,
+   "note": "Conjunto Siena talle especial (saco + falda).",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-falda-talle-especial-azul-frente.webp",
+     "sha256": "66e730301e87832b15499c33901421cea484b32879ca1f19645d60880a3560ac",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.21"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P134",
+   "sku": "UNI-P134",
+   "name": "Saco de dama Venecia",
+   "names": [
+    "Saco de dama Venecia"
+   ],
+   "slug": "saco-de-dama-venecia",
+   "existing_id": 3683,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-dama-venecia-negro-frente.webp",
+     "sha256": "886ac484073b48df7daa358665ed3af6b1f641d470416b8d41b0f1f09e6f2a4b",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.22"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P133",
+   "sku": "UNI-P133",
+   "name": "Pantalón de vestir de dama Venecia",
+   "names": [
+    "Pantalón de vestir de dama Venecia"
+   ],
+   "slug": "pantalon-de-vestir-de-dama-venecia",
+   "existing_id": 3668,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-vestir-de-dama-venecia-negro-frente.webp",
+     "sha256": "886ac484073b48df7daa358665ed3af6b1f641d470416b8d41b0f1f09e6f2a4b",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.22"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P136",
+   "sku": "UNI-P136",
+   "name": "Saco de dama Venecia talle especial",
+   "names": [
+    "Saco de dama Venecia talle especial"
+   ],
+   "slug": "saco-de-dama-venecia-talle-especial",
+   "existing_id": 3709,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-saco-de-dama-venecia-talle-especial-azul-frente.webp",
+     "sha256": "9e049fc223891b58c198f530e50ec8bf2d85639c2d14a7a02ffc54e1f45166d8",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.23"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P135",
+   "sku": "UNI-P135",
+   "name": "Pantalón de vestir de dama Venecia talle especial",
+   "names": [
+    "Pantalón de vestir de dama Venecia talle especial"
+   ],
+   "slug": "pantalon-de-vestir-de-dama-venecia-talle-especial",
+   "existing_id": 3698,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-vestir-de-dama-venecia-talle-especial-azul-frente.webp",
+     "sha256": "9e049fc223891b58c198f530e50ec8bf2d85639c2d14a7a02ffc54e1f45166d8",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.23"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P139",
+   "sku": "UNI-P139",
+   "name": "Camisa de dama de poplín",
+   "names": [
+    "Camisa de dama de poplín"
+   ],
+   "slug": "camisa-de-dama-de-poplin",
+   "existing_id": 3755,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-de-dama-de-poplin-blanco-frente.webp",
+     "sha256": "b8a4870aa68eab68601388f7a54cb5997faff725d3bb184227dce7ebbded2f06",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.24"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P140",
+   "sku": "UNI-P140",
+   "name": "Camisa de dama de poplín talle especial",
+   "names": [
+    "Camisa de dama de poplín talle especial"
+   ],
+   "slug": "camisa-de-dama-de-poplin-talle-especial",
+   "existing_id": 3764,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-de-dama-de-poplin-talle-especial-blanco-frente.webp",
+     "sha256": "04bedd2ab1774610099ac6a38426e508696747d1322ca752a4ecc1466eee5329",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.25"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P141",
+   "sku": "UNI-P141",
+   "name": "Camisa de dama de poplín talle súper especial",
+   "names": [
+    "Camisa de dama de poplín talle súper especial"
+   ],
+   "slug": "camisa-de-dama-de-poplin-talle-super-especial",
+   "existing_id": 3771,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-de-dama-de-poplin-talle-super-especial-blanco-frente.webp",
+     "sha256": "855ce47ae4621c14f992a979a986b093dd7fde0de4f1e8f05b2456aa1cfadf4d",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.26"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P113",
+   "sku": "UNI-P113",
+   "name": "Chaleco de dama",
+   "names": [
+    "Chaleco de dama"
+   ],
+   "slug": "chaleco-de-dama",
+   "existing_id": 2940,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-de-dama-azul-frente.webp",
+     "sha256": "d7b3ff04c072cf5ea9bc8d205652c506989ce3ba98c199850e23c304b92ca486",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.27"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P137",
+   "sku": "UNI-P137",
+   "name": "Cardigan",
+   "names": [
+    "Cardigan"
+   ],
+   "slug": "cardigan",
+   "existing_id": 3720,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-cardigan-negro-frente.webp",
+     "sha256": "6dc5525d246a9b0e446780c9073e2c9b8190b3e3d0852823aa15bd004406822d",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.28"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P123",
+   "sku": "UNI-P123",
+   "name": "Sobretodo de paño Velour de dama",
+   "names": [
+    "Sobretodo de paño Velour de dama"
+   ],
+   "slug": "sobretodo-de-pano-velour-de-dama",
+   "existing_id": 3083,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-sobretodo-de-pano-velour-de-dama-negro-frente.webp",
+     "sha256": "1a23998665d3fb9a6f50a4ac22e7173340e84a12431f77732477a678794fbf8e",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.29"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P138",
+   "sku": "UNI-P138",
+   "name": "Montgomery de paño Velour de dama",
+   "names": [
+    "Montgomery de paño Velour de dama"
+   ],
+   "slug": "montgomery-de-pano-velour-de-dama",
+   "existing_id": 3745,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-montgomery-de-pano-velour-de-dama-negro-frente.webp",
+     "sha256": "3b9e9f944b7109450b4fade07662f9a312b5a28c40aa9c70d92e5ce9f4b2c4f2",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Empresas y Oficinas p.30"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P013",
+   "sku": "UNI-P013",
+   "name": "Chomba piqué",
+   "names": [
+    "Chomba piqué"
+   ],
+   "slug": "chomba-pique",
+   "existing_id": 393,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Verde, Beige (con todos sus talles, al precio x5).",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chomba-pique-azul-frente.webp",
+     "sha256": "a5ca9fa50e99a2145cd0eeb9c008d77fb468f37fbe2e351e7dc1b78c56ba7ef5",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Comercio y Atención p.1"
+    },
+    {
+     "filename": "uniforma-dic2026-chomba-pique-verde-frente.webp",
+     "sha256": "8eda5602dc3822377cace348b3f5c113bbe805ffcd1f73ffd52ae2534bdf56c8",
+     "color": "Verde",
+     "color_slug": "verde",
+     "view": "frente",
+     "source": "Comercio y Atención p.2"
+    },
+    {
+     "filename": "uniforma-dic2026-chomba-pique-beige-frente.webp",
+     "sha256": "cf53bbbe4ff9c9c3e0aab6e39f104117e8910b99457464f64c70d3b2429f21f4",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Campo y Tradición p.6"
+    }
+   ],
+   "add_colors": [
+    "Verde",
+    "Beige"
+   ]
+  },
+  {
+   "key": "nuevo-chomba-pique-dama",
+   "sku": "",
+   "name": "Chomba piqué dama",
+   "names": [
+    "Chomba piqué dama"
+   ],
+   "slug": "chomba-pique-dama",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "Agrega a la ficha el color Bordó (con todos sus talles, al precio x5).",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chomba-pique-dama-bordo-frente.webp",
+     "sha256": "1c75f868976cd04114e4664678d87d9d26b853db1318a4426ed5126fce9fc2ca",
+     "color": "Bordó",
+     "color_slug": "bordo",
+     "view": "frente",
+     "source": "Comercio y Atención p.3"
+    }
+   ],
+   "add_colors": [
+    "Bordó"
+   ]
+  },
+  {
+   "key": "UNI-P002",
+   "sku": "UNI-P002",
+   "name": "Remera clásica algodón 24/1",
+   "names": [
+    "Remera clásica algodón 24/1"
+   ],
+   "slug": "remera-clasica-algodon-24-1",
+   "existing_id": 265,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Blanco (con todos sus talles, al precio x5).",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-remera-clasica-algodon-24-1-blanco-frente.webp",
+     "sha256": "18a95bf78561e294d91a55f6e598001f050dd74843ed85d1b0b443c336206e9e",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Comercio y Atención p.4"
+    }
+   ],
+   "add_colors": [
+    "Blanco"
+   ]
+  },
+  {
+   "key": "UNI-P095",
+   "sku": "UNI-P095",
+   "name": "Remera clásica cuello V",
+   "names": [
+    "Remera clásica cuello V"
+   ],
+   "slug": "remera-clasica-cuello-v",
+   "existing_id": 2068,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-remera-clasica-cuello-v-melange-frente.webp",
+     "sha256": "9d74372559abcdf4e7420a8c8e17eb4c1a96a2bdd08e6763b5f988bcd0143ece",
+     "color": "Melange",
+     "color_slug": "melange",
+     "view": "frente",
+     "source": "Comercio y Atención p.5"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P005",
+   "sku": "UNI-P005",
+   "name": "Remera mujer",
+   "names": [
+    "Remera mujer"
+   ],
+   "slug": "remera-mujer",
+   "existing_id": 385,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-remera-mujer-beige-frente.webp",
+     "sha256": "732deeb0f34afca9b8664db7cc7320c9551aeecd3eaa7e82329ffbf71eaf559f",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Comercio y Atención p.6"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P004",
+   "sku": "UNI-P004",
+   "name": "Remera oversize",
+   "names": [
+    "Remera oversize"
+   ],
+   "slug": "remera-oversize",
+   "existing_id": 384,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Azul petróleo (con todos sus talles, al precio x5). Color nuevo en la web, tomado de la foto (azul grisáceo). Revisar el nombre.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-remera-oversize-azul-petroleo-frente.webp",
+     "sha256": "167898c3724d241f1ba930d97de3b34a747ecc49cc401c07627604d5eeefba44",
+     "color": "Azul petróleo",
+     "color_slug": "azul-petroleo",
+     "view": "frente",
+     "source": "Comercio y Atención p.7"
+    }
+   ],
+   "add_colors": [
+    "Azul petróleo"
+   ]
+  },
+  {
+   "key": "UNI-P015",
+   "sku": "UNI-P015",
+   "name": "Buzo canguro frizado",
+   "names": [
+    "Buzo canguro frizado"
+   ],
+   "slug": "buzo-canguro-frizado",
+   "existing_id": 395,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Verde (con todos sus talles, al precio x5).",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-buzo-canguro-frizado-verde-frente.webp",
+     "sha256": "326a9766123105370ac00a27c84d08e5a27982384b74b8d09a69f9a65c7ae9d4",
+     "color": "Verde",
+     "color_slug": "verde",
+     "view": "frente",
+     "source": "Comercio y Atención p.9"
+    }
+   ],
+   "add_colors": [
+    "Verde"
+   ]
+  },
+  {
+   "key": "UNI-P029",
+   "sku": "UNI-P029",
+   "name": "Pantalón wide leg mujer",
+   "names": [
+    "Pantalón wide leg mujer"
+   ],
+   "slug": "pantalon-wide-leg-mujer",
+   "existing_id": 409,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-wide-leg-mujer-celeste-liso-frente.webp",
+     "sha256": "0bfd8559684c30e6cf43409f4c22507a6a1b71495e2b700fc0166bf4d96df568",
+     "color": "Celeste liso",
+     "color_slug": "celeste-liso",
+     "view": "frente",
+     "source": "Comercio y Atención p.10"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P030",
+   "sku": "UNI-P030",
+   "name": "Pantalón elastizado mujer",
+   "names": [
+    "Pantalón elastizado mujer"
+   ],
+   "slug": "pantalon-elastizado-mujer",
+   "existing_id": 410,
+   "is_new": false,
+   "auto": true,
+   "note": "Misma prenda en calce curvy: va a la galería sin color.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-elastizado-mujer-azul-localizado-frente.webp",
+     "sha256": "c0749aa9b0da200f223a07f20aa7ac7d50e6c4f62510de21c4f289874772730d",
+     "color": "Azul localizado",
+     "color_slug": "azul-localizado",
+     "view": "frente",
+     "source": "Comercio y Atención p.11"
+    },
+    {
+     "filename": "uniforma-dic2026-pantalon-elastizado-mujer-curvy.webp",
+     "sha256": "266006c8c154d70a643a81f72449edd10b3c3bed088b54f0efdc23de53576e72",
+     "color": "Azul localizado",
+     "color_slug": "azul-localizado",
+     "view": "curvy",
+     "source": "Comercio y Atención p.15"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P022",
+   "sku": "UNI-P022",
+   "name": "Pantalón jean recto hombre semirrígido",
+   "names": [
+    "Pantalón jean recto hombre semirrígido"
+   ],
+   "slug": "pantalon-jean-recto-hombre-semirrigido",
+   "existing_id": 402,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-jean-recto-hombre-semirrigido-azul-localizado-frente.webp",
+     "sha256": "9cc487064f7f0eac0a2468c0c24ccd7586de1f0f480c3590bf67a1d5bfa50ccb",
+     "color": "Azul localizado",
+     "color_slug": "azul-localizado",
+     "view": "frente",
+     "source": "Comercio y Atención p.12"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P024",
+   "sku": "UNI-P024",
+   "name": "Pantalón jean baggy hombre",
+   "names": [
+    "Pantalón jean baggy hombre"
+   ],
+   "slug": "pantalon-jean-baggy-hombre",
+   "existing_id": 404,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-jean-baggy-hombre-celeste-localizado-frente.webp",
+     "sha256": "5a480e4a23f04ef6bf6a05b0eff6b8d562c42bca62e6088e94f53a958ad9dc33",
+     "color": "Celeste localizado",
+     "color_slug": "celeste-localizado",
+     "view": "frente",
+     "source": "Comercio y Atención p.13"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P028",
+   "sku": "UNI-P028",
+   "name": "Pantalón jean recto mujer",
+   "names": [
+    "Pantalón jean recto mujer"
+   ],
+   "slug": "pantalon-jean-recto-mujer",
+   "existing_id": 408,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Celeste localizado (con todos sus talles, al precio x5). Jean claro recto/amplio de mujer: se tomó como el recto de mujer. Revisar.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-jean-recto-mujer-celeste-localizado-frente.webp",
+     "sha256": "9dff3a2722e08a3a93c354461071d80fdd2736cc17143dcce9c4dc0bee68d949",
+     "color": "Celeste localizado",
+     "color_slug": "celeste-localizado",
+     "view": "frente",
+     "source": "Comercio y Atención p.14"
+    }
+   ],
+   "add_colors": [
+    "Celeste localizado"
+   ]
+  },
+  {
+   "key": "UNI-P023",
+   "sku": "UNI-P023",
+   "name": "Pantalón jean recto elastizado",
+   "names": [
+    "Pantalón jean recto elastizado"
+   ],
+   "slug": "pantalon-jean-recto-elastizado",
+   "existing_id": 403,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-jean-recto-elastizado-azul-localizado-frente.webp",
+     "sha256": "6fcc460cfb96bdbdb8d340de42d11836e40c5dd648c4d48e883024852a5ed98c",
+     "color": "Azul localizado",
+     "color_slug": "azul-localizado",
+     "view": "frente",
+     "source": "Comercio y Atención p.16"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-pantalon-jean-baggy-hombre-talle-especial",
+   "sku": "",
+   "name": "Pantalón jean baggy hombre talle especial",
+   "names": [
+    "Pantalón jean baggy hombre talle especial"
+   ],
+   "slug": "pantalon-jean-baggy-hombre-talle-especial",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-jean-baggy-hombre-talle-especial-celeste-localizado-frente.webp",
+     "sha256": "cf34ad4e6bb7bc0649c921c9534a4a4fd09156a298f0f9560a6639fc6334475c",
+     "color": "Celeste localizado",
+     "color_slug": "celeste-localizado",
+     "view": "frente",
+     "source": "Comercio y Atención p.17"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P056",
+   "sku": "UNI-P056",
+   "name": "Chaqueta Arciel clásica",
+   "names": [
+    "Chaqueta Arciel clásica"
+   ],
+   "slug": "chaqueta-arciel-clasica",
+   "existing_id": 436,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaqueta-arciel-clasica-blanco-frente.webp",
+     "sha256": "12e499be3e3413cb21e8512699f978619af3d9365152e773ea28992c85308097",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.1"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P057",
+   "sku": "UNI-P057",
+   "name": "Chaqueta Mao clásica",
+   "names": [
+    "Chaqueta Mao clásica"
+   ],
+   "slug": "chaqueta-mao-clasica",
+   "existing_id": 437,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaqueta-mao-clasica-negro-frente.webp",
+     "sha256": "c4ff3ce878668a1cd74814d731828ef028425d38311d618e6a4711903f63c901",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.2"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P058",
+   "sku": "UNI-P058",
+   "name": "Chaqueta de gabardina clásica",
+   "names": [
+    "Chaqueta de gabardina clásica"
+   ],
+   "slug": "chaqueta-de-gabardina-clasica",
+   "existing_id": 438,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaqueta-de-gabardina-clasica-blanco-frente.webp",
+     "sha256": "ca4787f6f79104faa8a03c7b62f3b9f9b9aacd6d5b126adfd1e11350e392dfd9",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.3"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P059",
+   "sku": "UNI-P059",
+   "name": "Chaqueta de gabardina B/E",
+   "names": [
+    "Chaqueta de gabardina B/E"
+   ],
+   "slug": "chaqueta-de-gabardina-b-e",
+   "existing_id": 439,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaqueta-de-gabardina-b-e-negro-frente.webp",
+     "sha256": "bf02b8932900ef27d93f34fe3e402545b486ec7bf2a2485e1647db029b53e007",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.4"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P060",
+   "sku": "UNI-P060",
+   "name": "Chaqueta escote V",
+   "names": [
+    "Chaqueta escote V"
+   ],
+   "slug": "chaqueta-escote-v",
+   "existing_id": 440,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaqueta-escote-v-blanco-frente.webp",
+     "sha256": "e6bd3427784b77ba8f5778cbc99761b445d571c6949a0b3fc658b9bf27d272b5",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.5"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-chaqueta-air-respirable",
+   "sku": "",
+   "name": "Chaqueta Air respirable",
+   "names": [
+    "Chaqueta Air respirable"
+   ],
+   "slug": "chaqueta-air-respirable",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaqueta-air-respirable-beige-frente.webp",
+     "sha256": "ce33a932b7d4ac08017600fd9d7090ea085d67ecc75583b690cedeb0bcf81c6a",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.6"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P061",
+   "sku": "UNI-P061",
+   "name": "Chaqueta de jean",
+   "names": [
+    "Chaqueta de jean"
+   ],
+   "slug": "chaqueta-de-jean",
+   "existing_id": 441,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaqueta-de-jean-azul-frente.webp",
+     "sha256": "7430ddebfef2770eb4de0c63d52fb35a63ac8aa6dd1e27962930833bc2eae25a",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.7"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P062",
+   "sku": "UNI-P062",
+   "name": "Chaqueta Celta",
+   "names": [
+    "Chaqueta Celta"
+   ],
+   "slug": "chaqueta-celta",
+   "existing_id": 442,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaqueta-celta-celeste-frente.webp",
+     "sha256": "682441071e2cf12c845f6b263acc800cc1edf0871cf7403478788dff5120be1b",
+     "color": "Celeste",
+     "color_slug": "celeste",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.8"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P065",
+   "sku": "UNI-P065",
+   "name": "Pantalón náutico",
+   "names": [
+    "Pantalón náutico"
+   ],
+   "slug": "pantalon-nautico",
+   "existing_id": 445,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-nautico-blanco-frente.webp",
+     "sha256": "faddec7c451cd9f726c5769158b6087ce0a0e7403033d9d9021cf112677d7a30",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.9"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P066",
+   "sku": "UNI-P066",
+   "name": "Pantalón pied-de-poule",
+   "names": [
+    "Pantalón pied-de-poule"
+   ],
+   "slug": "pantalon-pied-de-poule",
+   "existing_id": 446,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-pied-de-poule-gris-frente.webp",
+     "sha256": "682e139a574cc53b43a4273ab1b6c73fcd733008846657812fccca342d6acbb5",
+     "color": "Gris",
+     "color_slug": "gris",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.10"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P067",
+   "sku": "UNI-P067",
+   "name": "Pantalón rayado",
+   "names": [
+    "Pantalón rayado"
+   ],
+   "slug": "pantalon-rayado",
+   "existing_id": 447,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-rayado-negro-frente.webp",
+     "sha256": "4f9ad9327247e5280bb148baa57ad9ae9d213c5589326b7eec4a2d144ff4c5c8",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.11"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P068",
+   "sku": "UNI-P068",
+   "name": "Pantalón de salón hombre",
+   "names": [
+    "Pantalón de salón hombre"
+   ],
+   "slug": "pantalon-de-salon-hombre",
+   "existing_id": 448,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-salon-hombre-negro-frente.webp",
+     "sha256": "2ed2f0058e1362563b40ae86979a947b3b6815fb1c9ddbff002aede9634a2ce9",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.12"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P069",
+   "sku": "UNI-P069",
+   "name": "Pantalón de salón mujer",
+   "names": [
+    "Pantalón de salón mujer"
+   ],
+   "slug": "pantalon-de-salon-mujer",
+   "existing_id": 449,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-de-salon-mujer-negro-frente.webp",
+     "sha256": "18bccb625b36270728bdd6da7d1d3a7c1d75b23a2804a070f6b496c555ab12e2",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (chaquetas) p.13"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P070",
+   "sku": "UNI-P070",
+   "name": "Gorro hongo de chef de gabardina",
+   "names": [
+    "Gorro hongo de chef de gabardina"
+   ],
+   "slug": "gorro-hongo-de-chef-de-gabardina",
+   "existing_id": 450,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-gorro-hongo-de-chef-de-gabardina-negro-frente.webp",
+     "sha256": "76f288d8f3533999bd4bf6299bdb8f7780fc5900f29df39f1fa31c50d3697119",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.1"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P071",
+   "sku": "UNI-P071",
+   "name": "Gorro pirata tropical",
+   "names": [
+    "Gorro pirata tropical"
+   ],
+   "slug": "gorro-pirata-tropical",
+   "existing_id": 451,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-gorro-pirata-tropical-negro-frente.webp",
+     "sha256": "6bb7a9ac9ecf9180e4ffd6bca5070abb028b24149b2d0361be7956292ac63b2e",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.2"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P072",
+   "sku": "UNI-P072",
+   "name": "Bandana tropical",
+   "names": [
+    "Bandana tropical"
+   ],
+   "slug": "bandana-tropical",
+   "existing_id": 452,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-bandana-tropical-blanco-frente.webp",
+     "sha256": "51d64a377edaa7e0bfb9db194822e10c165c39972564ada9279d829caf715b86",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.3"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P073",
+   "sku": "UNI-P073",
+   "name": "Gorro pirata de jean",
+   "names": [
+    "Gorro pirata de jean"
+   ],
+   "slug": "gorro-pirata-de-jean",
+   "existing_id": 453,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-gorro-pirata-de-jean-azul-frente.webp",
+     "sha256": "af1a9332baf550e228c8ace4110c4d10f29e215be873244e37459e86575fff0a",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.4"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P105",
+   "sku": "UNI-P105",
+   "name": "Camisa de dama manga 3/4",
+   "names": [
+    "Camisa de dama manga 3/4"
+   ],
+   "slug": "camisa-de-dama-manga-3-4",
+   "existing_id": 2786,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-de-dama-manga-3-4-negro-frente.webp",
+     "sha256": "0f9df3a7b86ef1a38b9cfeb966a883854cd183ca257006d02931fcb20ec845ec",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.5"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P064",
+   "sku": "UNI-P064",
+   "name": "Camisa de hombre manga larga",
+   "names": [
+    "Camisa de hombre manga larga"
+   ],
+   "slug": "camisa-de-hombre-manga-larga",
+   "existing_id": 444,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-camisa-de-hombre-manga-larga-blanco-frente.webp",
+     "sha256": "00b51ec76bf72deeda905c8fc02f143e578e93ae65cec875377e569aae579a93",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.6"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P074",
+   "sku": "UNI-P074",
+   "name": "Calzado Comfort",
+   "names": [
+    "Calzado Comfort"
+   ],
+   "slug": "calzado-comfort",
+   "existing_id": 454,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-calzado-comfort-negro-frente.webp",
+     "sha256": "63eeb52241ee7eeccca17b68b737c42d7a30549766732ba6e678907716bc5eb0",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.7"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P075",
+   "sku": "UNI-P075",
+   "name": "Calzado Comfort antideslizante",
+   "names": [
+    "Calzado Comfort antideslizante"
+   ],
+   "slug": "calzado-comfort-antideslizante",
+   "existing_id": 455,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-calzado-comfort-antideslizante-blanco-frente.webp",
+     "sha256": "d60b88b15dc3f97d02e1bf4d9802e742633083fcd4ebef711a2b801d65b3f89d",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.8"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P076",
+   "sku": "UNI-P076",
+   "name": "Calzado antideslizante",
+   "names": [
+    "Calzado antideslizante"
+   ],
+   "slug": "calzado-antideslizante",
+   "existing_id": 456,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Gris (con todos sus talles, al precio x5).",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-calzado-antideslizante-gris-frente.webp",
+     "sha256": "803ff4624d1b1e489239f9202894693116d01818dfae1b8c4c2930cab8791ae3",
+     "color": "Gris",
+     "color_slug": "gris",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.9"
+    }
+   ],
+   "add_colors": [
+    "Gris"
+   ]
+  },
+  {
+   "key": "UNI-P077",
+   "sku": "UNI-P077",
+   "name": "Botín dieléctrico",
+   "names": [
+    "Botín dieléctrico"
+   ],
+   "slug": "botin-dielectrico",
+   "existing_id": 457,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-botin-dielectrico-negro-frente.webp",
+     "sha256": "0382e0a0d1971331fa48f84bb27d89152e152ff03786176ebca52959ba741061",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.10"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P078",
+   "sku": "UNI-P078",
+   "name": "Zapato dieléctrico",
+   "names": [
+    "Zapato dieléctrico"
+   ],
+   "slug": "zapato-dielectrico",
+   "existing_id": 458,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-zapato-dielectrico-negro-frente.webp",
+     "sha256": "4be39b1cab7f50fd88fdd1251d31d30ad6c1901526be4af3c4fdacbffbc0aa4b",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 2 p.11"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P039",
+   "sku": "UNI-P039",
+   "name": "Delantal tropical mecánico",
+   "names": [
+    "Delantal tropical mecánico"
+   ],
+   "slug": "delantal-tropical-mecanico",
+   "existing_id": 419,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-tropical-mecanico-negro-frente.webp",
+     "sha256": "cdeb5aaf110aea77af826cc129c3fa0338f0c6e7c6c1aa45fdae55a53ff9b42a",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.1"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P040",
+   "sku": "UNI-P040",
+   "name": "Delantal clásico de gabardina",
+   "names": [
+    "Delantal clásico de gabardina"
+   ],
+   "slug": "delantal-clasico-de-gabardina",
+   "existing_id": 420,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-clasico-de-gabardina-blanco-frente.webp",
+     "sha256": "32f3c6bede11ac3382e712f08660ea2f72486ac1d61312677c86fe80b9e0a108",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.2"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P041",
+   "sku": "UNI-P041",
+   "name": "Delantal clásico de jean",
+   "names": [
+    "Delantal clásico de jean"
+   ],
+   "slug": "delantal-clasico-de-jean",
+   "existing_id": 421,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-clasico-de-jean-azul-frente.webp",
+     "sha256": "d7f6de6e77b5bbc51b75fa2d84fdd30ce111583898aa49bf9844115a93c1c61f",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.3"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P042",
+   "sku": "UNI-P042",
+   "name": "Delantal clásico de PVC",
+   "names": [
+    "Delantal clásico de PVC"
+   ],
+   "slug": "delantal-clasico-de-pvc",
+   "existing_id": 422,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-clasico-de-pvc-negro-frente.webp",
+     "sha256": "b729ebf29b8d96d745ea824ef4f8d43167753badca144766350a0afaf30bf831",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.4"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P043",
+   "sku": "UNI-P043",
+   "name": "Delantal bandera de gabardina 8 oz",
+   "names": [
+    "Delantal bandera de gabardina 8 oz"
+   ],
+   "slug": "delantal-bandera-de-gabardina-8-oz",
+   "existing_id": 423,
+   "is_new": false,
+   "auto": true,
+   "note": "Bandera argentina. Bandera italiana.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-bandera-de-gabardina-8-oz-blanco-frente.webp",
+     "sha256": "1c2e24340a3668ecdb37cb975707c656677ccd40d723815a70df9cd593c973ab",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.5"
+    },
+    {
+     "filename": "uniforma-dic2026-delantal-bandera-de-gabardina-8-oz-negro-frente.webp",
+     "sha256": "4861ba2b50b15bacd8340b1daeaf5d2dd909d082ce84dfe0d3941f9ac4472654",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.6"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P044",
+   "sku": "UNI-P044",
+   "name": "Delantal camuflado con gorro pirata",
+   "names": [
+    "Delantal camuflado con gorro pirata"
+   ],
+   "slug": "delantal-camuflado-con-gorro-pirata",
+   "existing_id": 424,
+   "is_new": false,
+   "auto": true,
+   "note": "Gorro pirata camuflado (viene en el conjunto): va a la galería sin color.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-camuflado-con-gorro-pirata-verde-frente.webp",
+     "sha256": "2ee74b3f7139be40009cf36d20b762c057b6b7622e9ddcc22c3f9a5878c02e1a",
+     "color": "Verde",
+     "color_slug": "verde",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.7"
+    },
+    {
+     "filename": "uniforma-dic2026-delantal-camuflado-con-gorro-pirata-gorro-pirata.webp",
+     "sha256": "2d0736fc24e73f5b5e8f5d281595bdd15cfb7317442a836869af6cf183569782",
+     "color": "Verde",
+     "color_slug": "verde",
+     "view": "gorro-pirata",
+     "source": "Gastronomía y Hotelería 3 p.10"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P046",
+   "sku": "UNI-P046",
+   "name": "Delantal Mistela cruzado",
+   "names": [
+    "Delantal Mistela cruzado"
+   ],
+   "slug": "delantal-mistela-cruzado",
+   "existing_id": 426,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-mistela-cruzado-beige-frente.webp",
+     "sha256": "90101307e2735a53598be4dd8dec6c9f34816c1c5050628218dbc475567036b2",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.8"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P045",
+   "sku": "UNI-P045",
+   "name": "Delantal Lite cruzado",
+   "names": [
+    "Delantal Lite cruzado"
+   ],
+   "slug": "delantal-lite-cruzado",
+   "existing_id": 425,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-lite-cruzado-verde-frente.webp",
+     "sha256": "b76eda7d7dd8171495f29694b0c5f9bf8fc32f173e5e8aca4010c1ea5165b288",
+     "color": "Verde",
+     "color_slug": "verde",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería 3 p.9"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P047",
+   "sku": "UNI-P047",
+   "name": "Delantal Urban Bitter",
+   "names": [
+    "Delantal Urban Bitter"
+   ],
+   "slug": "delantal-urban-bitter",
+   "existing_id": 427,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-urban-bitter-azul-frente.webp",
+     "sha256": "ea2ea6ea62cb53dcecfe39e82b2637800be1f337d07c7a9298d43e08b0c33741",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.1"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P048",
+   "sku": "UNI-P048",
+   "name": "Delantal Urban Whisky",
+   "names": [
+    "Delantal Urban Whisky"
+   ],
+   "slug": "delantal-urban-whisky",
+   "existing_id": 428,
+   "is_new": false,
+   "auto": true,
+   "note": "Denim muy oscuro: se toma como Azul, como en noviembre.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-urban-whisky-azul-frente.webp",
+     "sha256": "b290a35ad9731e36e2c227f39db1abdd9211ed9a45fa14c4a1d57ebb5d1ddbee",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.2"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P049",
+   "sku": "UNI-P049",
+   "name": "Delantal Urban Campari",
+   "names": [
+    "Delantal Urban Campari"
+   ],
+   "slug": "delantal-urban-campari",
+   "existing_id": 429,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-urban-campari-negro-frente.webp",
+     "sha256": "c730fa796126cf47b13d64bd054f862f2b2cb6c2632a945313a7a0c5f7770d3b",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.3"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P050",
+   "sku": "UNI-P050",
+   "name": "Delantal Urban Tequila",
+   "names": [
+    "Delantal Urban Tequila"
+   ],
+   "slug": "delantal-urban-tequila",
+   "existing_id": 430,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-urban-tequila-negro-frente.webp",
+     "sha256": "22492c127b74028475aecb517702350f275dacd246a11adefb6583bd6c6abb49",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.4"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-delantal-aqua-repelente",
+   "sku": "",
+   "name": "Delantal Aqua repelente",
+   "names": [
+    "Delantal Aqua repelente"
+   ],
+   "slug": "delantal-aqua-repelente",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-aqua-repelente-azul-frente.webp",
+     "sha256": "ed9f9d24b43145c2716cfea5d6be2a9cd7cadf5134d90e806960aaa68ff0ec15",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.5"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-delantal-cotton",
+   "sku": "",
+   "name": "Delantal Cotton",
+   "names": [
+    "Delantal Cotton"
+   ],
+   "slug": "delantal-cotton",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-cotton-verde-frente.webp",
+     "sha256": "7a1b917c6cf5daf9e0e5a22260baf2557e6cef87f5797afdc31e17c320c8d2ee",
+     "color": "Verde",
+     "color_slug": "verde",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.6"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-delantal-pu-soft",
+   "sku": "",
+   "name": "Delantal PU Soft",
+   "names": [
+    "Delantal PU Soft"
+   ],
+   "slug": "delantal-pu-soft",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-pu-soft-marron-frente.webp",
+     "sha256": "5f05bd9bff74bb45f4780bb447a76d023779a25886c9af4200c9ba5dd13b9582",
+     "color": "Marrón",
+     "color_slug": "marron",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.7"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "nuevo-delantal-pvc-flex",
+   "sku": "",
+   "name": "Delantal PVC Flex",
+   "names": [
+    "Delantal PVC Flex"
+   ],
+   "slug": "delantal-pvc-flex",
+   "existing_id": 0,
+   "is_new": true,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-delantal-pvc-flex-negro-frente.webp",
+     "sha256": "b23241f04440638cc1089d36818b2390ec01fb3b157d855476f950b149f37d14",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.8"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P051",
+   "sku": "UNI-P051",
+   "name": "Faldón tropical mecánico",
+   "names": [
+    "Faldón tropical mecánico"
+   ],
+   "slug": "faldon-tropical-mecanico",
+   "existing_id": 431,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-faldon-tropical-mecanico-negro-frente.webp",
+     "sha256": "4541ffbfeb8a8a918bdb6a3dbb0c4682e934c795146d1f458c7b42d89333bed0",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.9"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P052",
+   "sku": "UNI-P052",
+   "name": "Faldón de jean",
+   "names": [
+    "Faldón de jean"
+   ],
+   "slug": "faldon-de-jean",
+   "existing_id": 432,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-faldon-de-jean-azul-frente.webp",
+     "sha256": "05caec5c57ef2f60ad5bdbce95ced12f841cb51ecac6f3d32b1e8e5bc1e4f243",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.10"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P053",
+   "sku": "UNI-P053",
+   "name": "Faldón de gabardina",
+   "names": [
+    "Faldón de gabardina"
+   ],
+   "slug": "faldon-de-gabardina",
+   "existing_id": 433,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-faldon-de-gabardina-beige-frente.webp",
+     "sha256": "c8dc4cb0b61ed39aa879fcc999939e95cccf395d72bd422a8ba16d80ffe4ecc5",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.11"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P054",
+   "sku": "UNI-P054",
+   "name": "Faldón Mistela",
+   "names": [
+    "Faldón Mistela"
+   ],
+   "slug": "faldon-mistela",
+   "existing_id": 434,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-faldon-mistela-beige-frente.webp",
+     "sha256": "89df4f90278a9cff879c636d788224bfba8a29a0d706275305c494cb7f065fce",
+     "color": "Beige",
+     "color_slug": "beige",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.12"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P055",
+   "sku": "UNI-P055",
+   "name": "Faldón Urban Jean",
+   "names": [
+    "Faldón Urban Jean"
+   ],
+   "slug": "faldon-urban-jean",
+   "existing_id": 435,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-faldon-urban-jean-azul-frente.webp",
+     "sha256": "9af91e599e79e8c5fae4c15e5cc2eb451250bbd94ba25458fb7e3a0db3b35771",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Gastronomía y Hotelería (delantales y faldones) p.13"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P038",
+   "sku": "UNI-P038",
+   "name": "Ambo médico clásico",
+   "names": [
+    "Ambo médico clásico"
+   ],
+   "slug": "ambo-medico-clasico",
+   "existing_id": 418,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Azul, Celeste, Verde Acqua (con todos sus talles, al precio x5).",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-negro-frente.webp",
+     "sha256": "d0b5965dcb0a50a7da171dcca523d07dc0d8138c7388c2334bb1e20972133bc1",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Salud y Estética p.1"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-blanco-frente.webp",
+     "sha256": "be674f48938930efa6f576c074521aa4de112dc37930e8a2898df1e833e491f1",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Salud y Estética p.2"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-rosa-frente.webp",
+     "sha256": "2453c29efd6194f4b76b967c8c0ade4f992440feed181449b07d7ed2cbaa2c20",
+     "color": "Rosa",
+     "color_slug": "rosa",
+     "view": "frente",
+     "source": "Salud y Estética p.3"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-bordo-frente.webp",
+     "sha256": "2c0a7f6b4f714eb9a6cb6d1dc9953d9ab94d73cc9841adfaff013559d696ac01",
+     "color": "Bordó",
+     "color_slug": "bordo",
+     "view": "frente",
+     "source": "Salud y Estética p.4"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-lila-frente.webp",
+     "sha256": "7cc31fadd5343107cef6224ba220df33f9c9e640839e792b6904863c343c9039",
+     "color": "Lila",
+     "color_slug": "lila",
+     "view": "frente",
+     "source": "Salud y Estética p.5"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-violeta-frente.webp",
+     "sha256": "c11b3030a82d49167af975d79df31208c150fe141f3b098dcfffd6117c2e0ede",
+     "color": "Violeta",
+     "color_slug": "violeta",
+     "view": "frente",
+     "source": "Salud y Estética p.6"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-azul-frente.webp",
+     "sha256": "da0d4d04d22ffa91d493fe6f949ffd48c05bb3d3fdb62271792cc8a6ad891e1f",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Salud y Estética p.7"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-celeste-frente.webp",
+     "sha256": "3de66a06e030c377ff432e0fa7b89e06bde53e367fdb5001fc71412aabfe68d6",
+     "color": "Celeste",
+     "color_slug": "celeste",
+     "view": "frente",
+     "source": "Salud y Estética p.8"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-clasico-verde-acqua-frente.webp",
+     "sha256": "5f4f8b908f9a683cd0b54d9aa1abd6db03f6ef2c7a1300fe33d35970c2d3dc2f",
+     "color": "Verde Acqua",
+     "color_slug": "verde-acqua",
+     "view": "frente",
+     "source": "Salud y Estética p.9"
+    }
+   ],
+   "add_colors": [
+    "Azul",
+    "Celeste",
+    "Verde Acqua"
+   ]
+  },
+  {
+   "key": "UNI-P124",
+   "sku": "UNI-P124",
+   "name": "Ambo médico Runa",
+   "names": [
+    "Ambo médico Runa"
+   ],
+   "slug": "ambo-medico-runa",
+   "existing_id": 3118,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Coral, Celeste, Azul (con todos sus talles, al precio x5). Línea hombre: va a la galería sin color.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-negro-frente.webp",
+     "sha256": "d7f4ab9321b6bc283496b48da79105b22eab1d1c8c2c45f718de48256e2900b6",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Salud y Estética p.10"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-blanco-frente.webp",
+     "sha256": "c757d615c8b8378222ff947b4b11ccb05cf7a25d3c8e835da54ac7f6b9529d95",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Salud y Estética p.11"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-coral-frente.webp",
+     "sha256": "7dfdf14d8525f2d524f4e7317b88f6361d51c6920c629dcf4aa34e5f40871b41",
+     "color": "Coral",
+     "color_slug": "coral",
+     "view": "frente",
+     "source": "Salud y Estética p.12"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-bordo-frente.webp",
+     "sha256": "00ce73671018eebc8afd8e1ae74e1d454525c8d7b69092135e8e2994ceef3cb9",
+     "color": "Bordó",
+     "color_slug": "bordo",
+     "view": "frente",
+     "source": "Salud y Estética p.13"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-rosa-frente.webp",
+     "sha256": "06d942a0e979b0542cfe1ecf73d265a71a758dd1668c857ee6b3fa7b38bdb460",
+     "color": "Rosa",
+     "color_slug": "rosa",
+     "view": "frente",
+     "source": "Salud y Estética p.14"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-lila-frente.webp",
+     "sha256": "43b3f3c6c19469a2702ebb4acc9dfd742c2b82cd3ab90f939b24f8aa91865354",
+     "color": "Lila",
+     "color_slug": "lila",
+     "view": "frente",
+     "source": "Salud y Estética p.15"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-celeste-frente.webp",
+     "sha256": "7f497ec3e60fba364f0e4c362e56444bc5ba2c212beaff0b65b3032737a84d52",
+     "color": "Celeste",
+     "color_slug": "celeste",
+     "view": "frente",
+     "source": "Salud y Estética p.16"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-verde-acqua-frente.webp",
+     "sha256": "0141d76ce05f5d3739ffd3027b56f371d17b0e68812c296f07dc8110055f1e01",
+     "color": "Verde Acqua",
+     "color_slug": "verde-acqua",
+     "view": "frente",
+     "source": "Salud y Estética p.17"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-azul-frente.webp",
+     "sha256": "6b4fa7507b7a4b5a3b11a3cfbee838a98aa91ad9691ff165a2b3f62b1996f898",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Salud y Estética p.18"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-azul-y-blanco-frente.webp",
+     "sha256": "41826f17e10709217284b3f0ee8dfc0e1a04e46ce1f0272748e70fc2ab4bbe55",
+     "color": "Azul y Blanco",
+     "color_slug": "azul-y-blanco",
+     "view": "frente",
+     "source": "Salud y Estética p.19"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-hombre-1.webp",
+     "sha256": "7142788fa1ae4c7f9d88c7135b6778e693ab83717399919404d6db81e87db3a1",
+     "color": "Gris",
+     "color_slug": "gris",
+     "view": "hombre-1",
+     "source": "Salud y Estética p.43"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-hombre-2.webp",
+     "sha256": "7e029229e52d76ae37d15a51943217d163c8689c069de55e28a4156b6e3321f3",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "hombre-2",
+     "source": "Salud y Estética p.44"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-hombre-3.webp",
+     "sha256": "ce3e8c26aaeb2f3a28557b0e5bd40ce3fa936613a9473475d2e8c9731de29dad",
+     "color": "Bordó",
+     "color_slug": "bordo",
+     "view": "hombre-3",
+     "source": "Salud y Estética p.45"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-runa-hombre-4.webp",
+     "sha256": "fc474a109608769891629235fd48aefa7f113d6ac5e3717d3e2fc1db2b3e0483",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "hombre-4",
+     "source": "Salud y Estética p.46"
+    }
+   ],
+   "add_colors": [
+    "Coral",
+    "Celeste",
+    "Azul"
+   ]
+  },
+  {
+   "key": "UNI-P125",
+   "sku": "UNI-P125",
+   "name": "Ambo médico Amba",
+   "names": [
+    "Ambo médico Amba"
+   ],
+   "slug": "ambo-medico-amba",
+   "existing_id": 3154,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Blanco, Negro, Violeta, Celeste (con todos sus talles, al precio x5). Línea hombre: va a la galería sin color.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-blanco-frente.webp",
+     "sha256": "e17cbca50dde807480a0332b2c06174a011ee50904901fdbd4b6f84a8c51aaa5",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Salud y Estética p.20"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-gris-frente.webp",
+     "sha256": "0ccb2a3f9b8492efe34a7c9419be4e5da7c2228a0199ab07bd405bde39c30191",
+     "color": "Gris",
+     "color_slug": "gris",
+     "view": "frente",
+     "source": "Salud y Estética p.21"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-negro-frente.webp",
+     "sha256": "59c7618aae92c942156937c61a9a2d4f5a7742ffec3415b9ed06e60055e7945d",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Salud y Estética p.22"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-bordo-frente.webp",
+     "sha256": "ee10a3b5b79ed460dc0794cd1bf97cc4f0a594fb1d0fb3c8589e03290f02215f",
+     "color": "Bordó",
+     "color_slug": "bordo",
+     "view": "frente",
+     "source": "Salud y Estética p.23"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-rosa-frente.webp",
+     "sha256": "3e035a03c50efa4d86ea79cdab713dd163e46ad07e3ee2276119d108b25ca235",
+     "color": "Rosa",
+     "color_slug": "rosa",
+     "view": "frente",
+     "source": "Salud y Estética p.24"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-lila-frente.webp",
+     "sha256": "e55df37aa179b4bb484e4d8a9d60cf5385071b015191fe8c9915f6bcb0235326",
+     "color": "Lila",
+     "color_slug": "lila",
+     "view": "frente",
+     "source": "Salud y Estética p.25"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-violeta-frente.webp",
+     "sha256": "9b33c364e2903703090f24f09b73bac55a18736f537d31803ac9f2f011ebea4b",
+     "color": "Violeta",
+     "color_slug": "violeta",
+     "view": "frente",
+     "source": "Salud y Estética p.26"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-azul-frente.webp",
+     "sha256": "aa47ef26cb02919bd1fcb2b4c5bc357a316aa3e6260c6afddbd83c317fdecca1",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Salud y Estética p.27"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-celeste-frente.webp",
+     "sha256": "63c287d7d1e934982d4bacdfe3a5aabf62a342e96553af8f51fe932296820db3",
+     "color": "Celeste",
+     "color_slug": "celeste",
+     "view": "frente",
+     "source": "Salud y Estética p.28"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-verde-acqua-frente.webp",
+     "sha256": "9cdcb96e457636815dbe9da3928c28596b3b630eb451d145f712a42496908d5e",
+     "color": "Verde Acqua",
+     "color_slug": "verde-acqua",
+     "view": "frente",
+     "source": "Salud y Estética p.29"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-gris-y-negro-frente.webp",
+     "sha256": "cff42cf9d350c957548f65f4375fffdac167a24713962bbfdc1de2a6579dfaa9",
+     "color": "Gris y Negro",
+     "color_slug": "gris-y-negro",
+     "view": "frente",
+     "source": "Salud y Estética p.30"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-azul-y-blanco-frente.webp",
+     "sha256": "14b08f4e7613fcda5cbc9579eac358c2995acd7fc8b8a0ed0434d3833449dd47",
+     "color": "Azul y Blanco",
+     "color_slug": "azul-y-blanco",
+     "view": "frente",
+     "source": "Salud y Estética p.31"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-hombre-1.webp",
+     "sha256": "41a6b4b6f822112b82b1d9fd9277e9cbe68e666d67dce6ba32e35ccab6bffeb5",
+     "color": "Gris",
+     "color_slug": "gris",
+     "view": "hombre-1",
+     "source": "Salud y Estética p.47"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-hombre-2.webp",
+     "sha256": "33a08db1d13e454b867479765c412dd529f2a4ca2de5dd28b471551bec7678e4",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "hombre-2",
+     "source": "Salud y Estética p.48"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-hombre-3.webp",
+     "sha256": "21113cb232fac680be3e4053869a70781e763ba879c8570de8e7202150620f48",
+     "color": "Lila",
+     "color_slug": "lila",
+     "view": "hombre-3",
+     "source": "Salud y Estética p.49"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-hombre-4.webp",
+     "sha256": "bee4b90a5414de5442c6adf9ac218b6ea8e7f90c89bdf682978cf137df86107e",
+     "color": "Azul y Blanco",
+     "color_slug": "azul-y-blanco",
+     "view": "hombre-4",
+     "source": "Salud y Estética p.50"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-hombre-5.webp",
+     "sha256": "f04c8bb70aaf471efaac907a33f139054e0ccd88da45a533216bfd43a4949e9d",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "hombre-5",
+     "source": "Salud y Estética p.51"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-amba-hombre-6.webp",
+     "sha256": "b20f0d0754609034b7d42a132fceaebc6c80a74a6133f18e133d6e355bebd70b",
+     "color": "Verde Acqua",
+     "color_slug": "verde-acqua",
+     "view": "hombre-6",
+     "source": "Salud y Estética p.52"
+    }
+   ],
+   "add_colors": [
+    "Blanco",
+    "Negro",
+    "Violeta",
+    "Celeste"
+   ]
+  },
+  {
+   "key": "UNI-P127",
+   "sku": "UNI-P127",
+   "name": "Ambo médico Mao",
+   "names": [
+    "Ambo médico Mao"
+   ],
+   "slug": "ambo-medico-mao",
+   "existing_id": 3231,
+   "is_new": false,
+   "auto": true,
+   "note": "Solo la chaqueta: va a la galería sin color.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-ambo-medico-mao-negro-frente.webp",
+     "sha256": "7270089df7eccf75d7556c9651d623f5ff39adeee863383a2a3fe2eb97eff652",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Salud y Estética p.40"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-mao-blanco-frente.webp",
+     "sha256": "24ab7949d08fcb9a890f40310b4c2bd414966d2e69ab7e63db2413256255fece",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "frente",
+     "source": "Salud y Estética p.41"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-mao-azul-frente.webp",
+     "sha256": "7de9a11b6bf6f5342715d203187e84b942c5f48042257fd77f9da260c00a588b",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Salud y Estética p.42"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-mao-chaqueta-1.webp",
+     "sha256": "b3a38f68fc6dd997453eef06e89a689748ad8f16c0ae50c24f16a41cb6808385",
+     "color": "Blanco",
+     "color_slug": "blanco",
+     "view": "chaqueta-1",
+     "source": "Salud y Estética p.38"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-mao-chaqueta-2.webp",
+     "sha256": "62ddb6e2ffe72b6875d6329ef6e7596613630968f24d2de61d9de1211be239f8",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "chaqueta-2",
+     "source": "Salud y Estética p.39"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P126",
+   "sku": "UNI-P126",
+   "name": "Ambo médico Milo",
+   "names": [
+    "Ambo médico Milo"
+   ],
+   "slug": "ambo-medico-milo",
+   "existing_id": 3200,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-ambo-medico-milo-negro-frente.webp",
+     "sha256": "2b9843d753a4e1fe35ff16cf05f411fbc6a9e7adc94613847af4cad9b83ecc3b",
+     "color": "Negro",
+     "color_slug": "negro",
+     "view": "frente",
+     "source": "Salud y Estética p.61"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-milo-bordo-frente.webp",
+     "sha256": "d4deec534705acbd0efa950a8a9534a3defe66c5ca02df771d34bf85e7a63f9d",
+     "color": "Bordó",
+     "color_slug": "bordo",
+     "view": "frente",
+     "source": "Salud y Estética p.62"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-milo-lila-frente.webp",
+     "sha256": "45679bbde1be28fe57c6dc082151fc34cc6393aa934e77cc9a897ed2cf5398a1",
+     "color": "Lila",
+     "color_slug": "lila",
+     "view": "frente",
+     "source": "Salud y Estética p.63"
+    },
+    {
+     "filename": "uniforma-dic2026-ambo-medico-milo-celeste-frente.webp",
+     "sha256": "61be641d689b0795355f4358469942a4073a06c3cf4ea8b9711d407b980579ec",
+     "color": "Celeste",
+     "color_slug": "celeste",
+     "view": "frente",
+     "source": "Salud y Estética p.64"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P101",
+   "sku": "UNI-P101",
+   "name": "Chaleco Pampa",
+   "names": [
+    "Chaleco Pampa"
+   ],
+   "slug": "chaleco-pampa",
+   "existing_id": 2317,
+   "is_new": false,
+   "auto": true,
+   "note": "",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-chaleco-pampa-bordo-frente.webp",
+     "sha256": "82a0529e259479932da642524e690ec6904c58f4845cf88b47e96d3ade207c69",
+     "color": "Bordó",
+     "color_slug": "bordo",
+     "view": "frente",
+     "source": "Campo y Tradición p.1"
+    }
+   ],
+   "add_colors": []
+  },
+  {
+   "key": "UNI-P102",
+   "sku": "UNI-P102",
+   "name": "Pantalón bombacha de campo",
+   "names": [
+    "Pantalón bombacha de campo"
+   ],
+   "slug": "pantalon-bombacha-de-campo",
+   "existing_id": 2411,
+   "is_new": false,
+   "auto": true,
+   "note": "Agrega a la ficha el color Marron (con todos sus talles, al precio x5). Color tomado de la foto (marrón verdoso). Revisar.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-pantalon-bombacha-de-campo-marron-frente.webp",
+     "sha256": "95731d366f02daf3f17a2618ad057097c4e0d0e07dac555a20a8a9b5f85d36bf",
+     "color": "Marron",
+     "color_slug": "marron",
+     "view": "frente",
+     "source": "Campo y Tradición p.2"
+    }
+   ],
+   "add_colors": [
+    "Marron"
+   ]
+  },
+  {
+   "key": "UNI-P111",
+   "sku": "UNI-P111",
+   "name": "Boinas de hilo",
+   "names": [
+    "Boinas de hilo"
+   ],
+   "slug": "boinas-de-hilo",
+   "existing_id": 2915,
+   "is_new": false,
+   "auto": true,
+   "note": "Boinas con guarda pampa (varios colores): va a la galería sin color.",
+   "images": [
+    {
+     "filename": "uniforma-dic2026-boinas-de-hilo-azul-frente.webp",
+     "sha256": "0a66d8831819699b8bdf8d09f728dc2861532f6ad3d121241d72956255382ca2",
+     "color": "Azul",
+     "color_slug": "azul",
+     "view": "frente",
+     "source": "Campo y Tradición p.3"
+    },
+    {
+     "filename": "uniforma-dic2026-boinas-de-hilo-guarda-pampa.webp",
+     "sha256": "4991070b118889ab51bf57e01bbdccb4d90ee3ff71d026d58b93a915a309a2b9",
+     "color": "Varios",
+     "color_slug": "varios",
+     "view": "guarda-pampa",
+     "source": "Campo y Tradición p.4"
+    }
+   ],
+   "add_colors": []
+  }
+ ],
+ "pending": [
+  {
+   "source": "Industria y Construcción p.6",
+   "reason": "Campera oscura con capucha: no tiene nombre (tampoco en noviembre). Podría ser el Camperón Anorak o la Campera corta Trucker de la lista de precios: confirmar y se carga."
+  },
+  {
+   "source": "Industria y Construcción p.20",
+   "reason": "Buzo medio cierre: en noviembre el txt decía «este no va»."
+  },
+  {
+   "source": "Industria y Construcción p.28 y p.29",
+   "reason": "Pantalón especial y pantalón cargo: en noviembre el txt decía «no va»."
+  },
+  {
+   "source": "Salud y Estética p.32 a p.37",
+   "reason": "Ambo con vivos y lazo lateral (Negro, Bordó, Lila, Celeste, Azul, Verde Acqua): no coincide con ningún modelo cargado. ¿Es el Ambo Premium Flex? Confirmar y se carga."
+  },
+  {
+   "source": "Salud y Estética p.53",
+   "reason": "Ambo de hombre coral con pantalón gris: no se sabe de qué línea es."
+  },
+  {
+   "source": "Salud y Estética p.54 a p.60",
+   "reason": "Ambos con pantalón estampado: no hay producto ni precio para esa línea."
+  },
+  {
+   "source": "Campo y Tradición p.5",
+   "reason": "Chomba verde: es el mismo color que la de Comercio p.2 (se usó esa)."
+  }
+ ]
+}

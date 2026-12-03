@@ -1,4 +1,18 @@
-UNIFORMA · ALTA DE PRODUCTOS NUEVOS · v1.1.0 (26/11/2026)
+UNIFORMA · ALTA DE PRODUCTOS NUEVOS · v1.2.0 (03/12/2026)
+
+NOVEDADES 1.2.0 (lista de precios y catálogos de diciembre)
+7 productos nuevos que están en la lista de precios y no existían en la web ni en este CSV:
+Pantalón de gabardina con bolsillo chino talle especial, Pantalón Trucker (foto: Industria p.4),
+Camperón Anorak Trucker, Campera Trucker Pampero, Camperón Minero Pampero, Camperón Sur Softshell y
+Campera corta Trucker (estos cinco, sin foto).
+Colores tomados de la lista de precios en 10 filas que aún no se hubieran creado (Chomba piqué dama +Bordó,
+Soft Shell, Aura, Embalse, Camisa de trabajo, Pantalón de trabajo clásico, cargo reforzado, Bermuda, Campera
+minero). Si la 1.1.0 ya se ejecutó, esas filas figuran como «Ya creado» y no cambian: los colores que hacen
+falta para las fotos los agrega «Catálogo diciembre».
+Los precios NO se cargan acá: los carga el plugin «UNIFORMA - Catálogo diciembre» para todos los productos.
+ORDEN: 1) este plugin (Revisar > Crear seleccionados), 2) «Catálogo diciembre» (precios y fotos).
+El plugin «Fotos de noviembre» ya no hace falta: «Catálogo diciembre» trae las mismas prendas con las
+fotos nuevas (fondo beige) y más colores.
 
 QUÉ HACE
 Crea en BORRADOR los 55 productos de data/productos-nuevos.csv: los que NO existen en la web según

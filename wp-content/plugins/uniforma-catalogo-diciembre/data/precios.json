@@ -1,0 +1,3561 @@
+{
+ "version": "1.0.0",
+ "source": "Precios de venta - Hoja 1 (03/12/2026)",
+ "items": [
+  {
+   "key": "UNI-P002",
+   "row": 2,
+   "list_name": "Remera clasica 24.1",
+   "supplier": "Lugano",
+   "sku": "UNI-P002",
+   "name": "Remera clásica algodón 24/1",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 20240,
+    "10": 19228,
+    "20": 18267,
+    "50": 17353
+   },
+   "con_iva": {
+    "5": 24490,
+    "10": 23266,
+    "20": 22103,
+    "50": 20997
+   }
+  },
+  {
+   "key": "UNI-P095",
+   "row": 3,
+   "list_name": "Remera clasica cuello V 24.1",
+   "supplier": "Lugano",
+   "sku": "UNI-P095",
+   "name": "Remera clásica cuello V",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 20900,
+    "10": 19855,
+    "20": 18862,
+    "50": 17919
+   },
+   "con_iva": {
+    "5": 25289,
+    "10": 24025,
+    "20": 22823,
+    "50": 21682
+   }
+  },
+  {
+   "key": "UNI-P003",
+   "row": 4,
+   "list_name": "Remera clasica Talle especial 24.1",
+   "supplier": "Lugano",
+   "sku": "UNI-P003",
+   "name": "Remera clásica talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 23540,
+    "10": 22363,
+    "20": 21245,
+    "50": 20183
+   },
+   "con_iva": {
+    "5": 28483,
+    "10": 27059,
+    "20": 25706,
+    "50": 24421
+   }
+  },
+  {
+   "key": "UNI-P096",
+   "row": 5,
+   "list_name": "Remera clasica Talle Super especial 24.1",
+   "supplier": "Lugano",
+   "sku": "UNI-P096",
+   "name": "Remera clásica talle súper especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 23940,
+    "10": 22743,
+    "20": 21606,
+    "50": 20526
+   },
+   "con_iva": {
+    "5": 28967,
+    "10": 27519,
+    "20": 26143,
+    "50": 24836
+   }
+  },
+  {
+   "key": "UNI-P004",
+   "row": 6,
+   "list_name": "Remera Oversize 24.1",
+   "supplier": "Lugano",
+   "sku": "UNI-P004",
+   "name": "Remera oversize",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 21840,
+    "10": 20748,
+    "20": 19711,
+    "50": 18725
+   },
+   "con_iva": {
+    "5": 26426,
+    "10": 25105,
+    "20": 23850,
+    "50": 22657
+   }
+  },
+  {
+   "key": "UNI-P005",
+   "row": 7,
+   "list_name": "Remeras mujer 24.1",
+   "supplier": "Lugano",
+   "sku": "UNI-P005",
+   "name": "Remera mujer",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 18900,
+    "10": 17955,
+    "20": 17057,
+    "50": 16204
+   },
+   "con_iva": {
+    "5": 22869,
+    "10": 21726,
+    "20": 20639,
+    "50": 19607
+   }
+  },
+  {
+   "key": "UNI-P013",
+   "row": 8,
+   "list_name": "Chomba pique",
+   "supplier": "Lugano",
+   "sku": "UNI-P013",
+   "name": "Chomba piqué",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 29700,
+    "10": 28215,
+    "20": 26804,
+    "50": 25464
+   },
+   "con_iva": {
+    "5": 35937,
+    "10": 34140,
+    "20": 32433,
+    "50": 30811
+   }
+  },
+  {
+   "key": "nuevo-chomba-pique-dama",
+   "row": 9,
+   "list_name": "Chomba pique Dama",
+   "supplier": "Lugano",
+   "sku": "",
+   "name": "Chomba piqué dama",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 27900,
+    "10": 26505,
+    "20": 25180,
+    "50": 23921
+   },
+   "con_iva": {
+    "5": 33759,
+    "10": 32071,
+    "20": 30467,
+    "50": 28944
+   }
+  },
+  {
+   "key": "UNI-P014",
+   "row": 10,
+   "list_name": "Chomba pique Talle especial",
+   "supplier": "Lugano",
+   "sku": "UNI-P014",
+   "name": "Chomba piqué talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 32400,
+    "10": 30780,
+    "20": 29241,
+    "50": 27779
+   },
+   "con_iva": {
+    "5": 39204,
+    "10": 37244,
+    "20": 35382,
+    "50": 33613
+   }
+  },
+  {
+   "key": "UNI-P015",
+   "row": 11,
+   "list_name": "Buzo canguro frisado",
+   "supplier": "HRG o Lugano ($16)",
+   "sku": "UNI-P015",
+   "name": "Buzo canguro frizado",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 45000,
+    "10": 42750,
+    "20": 40613,
+    "50": 38582
+   },
+   "con_iva": {
+    "5": 54450,
+    "10": 51728,
+    "20": 49141,
+    "50": 46684
+   }
+  },
+  {
+   "key": "UNI-P016",
+   "row": 13,
+   "list_name": "Buzo frisado cuello redondo",
+   "supplier": "HRG - Segurola",
+   "sku": "UNI-P016",
+   "name": "Buzo frizado cuello redondo",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 52200,
+    "10": 49590,
+    "20": 47111,
+    "50": 44755
+   },
+   "con_iva": {
+    "5": 63162,
+    "10": 60004,
+    "20": 57004,
+    "50": 54154
+   }
+  },
+  {
+   "key": "UNI-P017",
+   "row": 15,
+   "list_name": "Campera polar Unisex",
+   "supplier": "Segurola",
+   "sku": "UNI-P017",
+   "name": "Campera polar unisex",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 36000,
+    "10": 34200,
+    "20": 32490,
+    "50": 30866
+   },
+   "con_iva": {
+    "5": 43560,
+    "10": 41382,
+    "20": 39313,
+    "50": 37347
+   }
+  },
+  {
+   "key": "UNI-P018",
+   "row": 17,
+   "list_name": "Buzo Micro polar medio cierre",
+   "supplier": "Segurola",
+   "sku": "UNI-P018",
+   "name": "Buzo polar medio cierre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 32400,
+    "10": 30780,
+    "20": 29241,
+    "50": 27779
+   },
+   "con_iva": {
+    "5": 39204,
+    "10": 37244,
+    "20": 35382,
+    "50": 33613
+   }
+  },
+  {
+   "key": "UNI-P101",
+   "row": 18,
+   "list_name": "Chaleco Pampa",
+   "supplier": "Resero",
+   "sku": "UNI-P101",
+   "name": "Chaleco Pampa",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 28800,
+    "10": 27360,
+    "20": 25992,
+    "50": 24692
+   },
+   "con_iva": {
+    "5": 34848,
+    "10": 33106,
+    "20": 31450,
+    "50": 29878
+   }
+  },
+  {
+   "key": "UNI-P020",
+   "row": 19,
+   "list_name": "Chaleco Micro polar",
+   "supplier": "Segurola",
+   "sku": "UNI-P020",
+   "name": "Chaleco polar",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 30600,
+    "10": 29070,
+    "20": 27617,
+    "50": 26236
+   },
+   "con_iva": {
+    "5": 37026,
+    "10": 35175,
+    "20": 33416,
+    "50": 31745
+   }
+  },
+  {
+   "key": "UNI-P022",
+   "row": 20,
+   "list_name": "Pantalon Jeans recto hombre semi Elastizado/ rigido",
+   "supplier": "Corini",
+   "sku": "UNI-P022",
+   "name": "Pantalón jean recto hombre semirrígido",
+   "is_new": false,
+   "note": "La fila es «semi elastizado / rígido»: se aplica al semirrígido y al elastizado.",
+   "sin_iva": {
+    "5": 41800,
+    "10": 39710,
+    "20": 37725,
+    "50": 35838
+   },
+   "con_iva": {
+    "5": 50578,
+    "10": 48049,
+    "20": 45647,
+    "50": 43364
+   }
+  },
+  {
+   "key": "UNI-P023",
+   "row": 20,
+   "list_name": "Pantalon Jeans recto hombre semi Elastizado/ rigido",
+   "supplier": "Corini",
+   "sku": "UNI-P023",
+   "name": "Pantalón jean recto elastizado",
+   "is_new": false,
+   "note": "La fila es «semi elastizado / rígido»: se aplica al semirrígido y al elastizado.",
+   "sin_iva": {
+    "5": 41800,
+    "10": 39710,
+    "20": 37725,
+    "50": 35838
+   },
+   "con_iva": {
+    "5": 50578,
+    "10": 48049,
+    "20": 45647,
+    "50": 43364
+   }
+  },
+  {
+   "key": "UNI-P024",
+   "row": 22,
+   "list_name": "Pantalon jeans Baggy hombre",
+   "supplier": "Corini",
+   "sku": "UNI-P024",
+   "name": "Pantalón jean baggy hombre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 45600,
+    "10": 43320,
+    "20": 41154,
+    "50": 39096
+   },
+   "con_iva": {
+    "5": 55176,
+    "10": 52417,
+    "20": 49796,
+    "50": 47307
+   }
+  },
+  {
+   "key": "nuevo-pantalon-jean-baggy-hombre-talle-especial",
+   "row": 23,
+   "list_name": "Pantalon jeans Baggy hombre T.E",
+   "supplier": "Corini",
+   "sku": "",
+   "name": "Pantalón jean baggy hombre talle especial",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 55100,
+    "10": 52345,
+    "20": 49728,
+    "50": 47241
+   },
+   "con_iva": {
+    "5": 66671,
+    "10": 63337,
+    "20": 60171,
+    "50": 57162
+   }
+  },
+  {
+   "key": "UNI-P025",
+   "row": 24,
+   "list_name": "Panatalon cargo recto gabardina rigido o elastizado",
+   "supplier": "Corini",
+   "sku": "UNI-P025",
+   "name": "Jogger cargo recto de gabardina",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 49400,
+    "10": 46930,
+    "20": 44584,
+    "50": 42354
+   },
+   "con_iva": {
+    "5": 59774,
+    "10": 56785,
+    "20": 53946,
+    "50": 51249
+   }
+  },
+  {
+   "key": "UNI-P026",
+   "row": 25,
+   "list_name": "Pantalon cargo puño gabardina rigido o elastizado",
+   "supplier": "Corini",
+   "sku": "UNI-P026",
+   "name": "Jogger cargo con puño de gabardina",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 49400,
+    "10": 46930,
+    "20": 44584,
+    "50": 42354
+   },
+   "con_iva": {
+    "5": 59774,
+    "10": 56785,
+    "20": 53946,
+    "50": 51249
+   }
+  },
+  {
+   "key": "nuevo-jogger-cargo-con-puno-de-gabardina-talle-especial",
+   "row": 26,
+   "list_name": "Pantalon cargo puño gabardina T.E rigido o elastizado",
+   "supplier": "Corini",
+   "sku": "",
+   "name": "Jogger cargo con puño de gabardina talle especial",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 55100,
+    "10": 52345,
+    "20": 49728,
+    "50": 47241
+   },
+   "con_iva": {
+    "5": 66671,
+    "10": 63337,
+    "20": 60171,
+    "50": 57162
+   }
+  },
+  {
+   "key": "UNI-P027",
+   "row": 27,
+   "list_name": "Pantalon gabardina bolsillo chino colores",
+   "supplier": "Corini",
+   "sku": "UNI-P027",
+   "name": "Pantalón de gabardina con bolsillo chino",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 45600,
+    "10": 43320,
+    "20": 41154,
+    "50": 39096
+   },
+   "con_iva": {
+    "5": 55176,
+    "10": 52417,
+    "20": 49796,
+    "50": 47307
+   }
+  },
+  {
+   "key": "nuevo-pantalon-de-gabardina-con-bolsillo-chino-talle-especial",
+   "row": 28,
+   "list_name": "Pantalon gabardina bolsillo chino colores T.E",
+   "supplier": "Corini",
+   "sku": "",
+   "name": "Pantalón de gabardina con bolsillo chino talle especial",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 49400,
+    "10": 46930,
+    "20": 44584,
+    "50": 42354
+   },
+   "con_iva": {
+    "5": 59774,
+    "10": 56785,
+    "20": 53946,
+    "50": 51249
+   }
+  },
+  {
+   "key": "UNI-P028",
+   "row": 29,
+   "list_name": "Pantalon Jeans recto mujer",
+   "supplier": "Corini",
+   "sku": "UNI-P028",
+   "name": "Pantalón jean recto mujer",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 39900,
+    "10": 37905,
+    "20": 36010,
+    "50": 34209
+   },
+   "con_iva": {
+    "5": 48279,
+    "10": 45865,
+    "20": 43572,
+    "50": 41393
+   }
+  },
+  {
+   "key": "UNI-P030",
+   "row": 30,
+   "list_name": "Pantalon elastizado mujer",
+   "supplier": "Osadas",
+   "sku": "UNI-P030",
+   "name": "Pantalón elastizado mujer",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 22800,
+    "10": 21660,
+    "20": 20577,
+    "50": 19548
+   },
+   "con_iva": {
+    "5": 27588,
+    "10": 26209,
+    "20": 24898,
+    "50": 23653
+   }
+  },
+  {
+   "key": "UNI-P102",
+   "row": 31,
+   "list_name": "Pantalon Bombacha campo",
+   "supplier": "Resero",
+   "sku": "UNI-P102",
+   "name": "Pantalón bombacha de campo",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 32400,
+    "10": 30780,
+    "20": 29241,
+    "50": 27779
+   },
+   "con_iva": {
+    "5": 39204,
+    "10": 37244,
+    "20": 35382,
+    "50": 33613
+   }
+  },
+  {
+   "key": "UNI-P032",
+   "row": 32,
+   "list_name": "Pantalon cargo trabajo rigido",
+   "supplier": "Resero",
+   "sku": "UNI-P032",
+   "name": "Pantalón cargo de trabajo rígido",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 35100,
+    "10": 33345,
+    "20": 31678,
+    "50": 30094
+   },
+   "con_iva": {
+    "5": 42471,
+    "10": 40347,
+    "20": 38330,
+    "50": 36414
+   }
+  },
+  {
+   "key": "UNI-P103",
+   "row": 33,
+   "list_name": "Pantalon trabajo",
+   "supplier": "Resero",
+   "sku": "UNI-P103",
+   "name": "Pantalón de trabajo de gabardina 8 oz",
+   "is_new": false,
+   "note": "La lista dice solo «Pantalón trabajo» (Resero). Revisar que sea este.",
+   "sin_iva": {
+    "5": 27000,
+    "10": 25650,
+    "20": 24368,
+    "50": 23149
+   },
+   "con_iva": {
+    "5": 32670,
+    "10": 31037,
+    "20": 29485,
+    "50": 28010
+   }
+  },
+  {
+   "key": "UNI-P036",
+   "row": 34,
+   "list_name": "Camisa de trabajo",
+   "supplier": "Resero",
+   "sku": "UNI-P036",
+   "name": "Camisa de trabajo Grafa",
+   "is_new": false,
+   "note": "La lista dice «Camisa de trabajo» (Resero). Revisar que sea esta.",
+   "sin_iva": {
+    "5": 26100,
+    "10": 24795,
+    "20": 23555,
+    "50": 22377
+   },
+   "con_iva": {
+    "5": 31581,
+    "10": 30002,
+    "20": 28502,
+    "50": 27077
+   }
+  },
+  {
+   "key": "UNI-P039",
+   "row": 35,
+   "list_name": "Delantal Tropical Mecanico",
+   "supplier": "Full Complement",
+   "sku": "UNI-P039",
+   "name": "Delantal tropical mecánico",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 10880,
+    "10": 10336,
+    "20": 9819,
+    "50": 9328
+   },
+   "con_iva": {
+    "5": 13165,
+    "10": 12507,
+    "20": 11881,
+    "50": 11287
+   }
+  },
+  {
+   "key": "UNI-P040",
+   "row": 36,
+   "list_name": "Delantal clasico Gabardina",
+   "supplier": "Full Complement",
+   "sku": "UNI-P040",
+   "name": "Delantal clásico de gabardina",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 22880,
+    "10": 21736,
+    "20": 20649,
+    "50": 19617
+   },
+   "con_iva": {
+    "5": 27685,
+    "10": 26301,
+    "20": 24986,
+    "50": 23736
+   }
+  },
+  {
+   "key": "UNI-P041",
+   "row": 37,
+   "list_name": "Delantal clasico Jean",
+   "supplier": "Full Complement",
+   "sku": "UNI-P041",
+   "name": "Delantal clásico de jean",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 22800,
+    "10": 21660,
+    "20": 20577,
+    "50": 19548
+   },
+   "con_iva": {
+    "5": 27588,
+    "10": 26209,
+    "20": 24898,
+    "50": 23653
+   }
+  },
+  {
+   "key": "UNI-P042",
+   "row": 38,
+   "list_name": "Delantal clasico PVC",
+   "supplier": "Full Complement",
+   "sku": "UNI-P042",
+   "name": "Delantal clásico de PVC",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 14880,
+    "10": 14136,
+    "20": 13429,
+    "50": 12758
+   },
+   "con_iva": {
+    "5": 18005,
+    "10": 17105,
+    "20": 16249,
+    "50": 15437
+   }
+  },
+  {
+   "key": "UNI-P043",
+   "row": 39,
+   "list_name": "Delantal Bandera Gabardina 8oz",
+   "supplier": "Full Complement",
+   "sku": "UNI-P043",
+   "name": "Delantal bandera de gabardina 8 oz",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 38400,
+    "10": 36480,
+    "20": 34656,
+    "50": 32923
+   },
+   "con_iva": {
+    "5": 46464,
+    "10": 44141,
+    "20": 41934,
+    "50": 39837
+   }
+  },
+  {
+   "key": "UNI-P044",
+   "row": 40,
+   "list_name": "Delantal + gorro pirata camuflado",
+   "supplier": "Full Complement",
+   "sku": "UNI-P044",
+   "name": "Delantal camuflado con gorro pirata",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 33600,
+    "10": 31920,
+    "20": 30324,
+    "50": 28808
+   },
+   "con_iva": {
+    "5": 40656,
+    "10": 38623,
+    "20": 36692,
+    "50": 34857
+   }
+  },
+  {
+   "key": "UNI-P045",
+   "row": 41,
+   "list_name": "Delantal Lite cruzado",
+   "supplier": "Full Complement",
+   "sku": "UNI-P045",
+   "name": "Delantal Lite cruzado",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 26800,
+    "10": 25460,
+    "20": 24187,
+    "50": 22978
+   },
+   "con_iva": {
+    "5": 32428,
+    "10": 30807,
+    "20": 29266,
+    "50": 27803
+   }
+  },
+  {
+   "key": "UNI-P046",
+   "row": 42,
+   "list_name": "Delantal Mistela cruzado",
+   "supplier": "Full Complement",
+   "sku": "UNI-P046",
+   "name": "Delantal Mistela cruzado",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 40000,
+    "10": 38000,
+    "20": 36100,
+    "50": 34295
+   },
+   "con_iva": {
+    "5": 48400,
+    "10": 45980,
+    "20": 43681,
+    "50": 41497
+   }
+  },
+  {
+   "key": "UNI-P047",
+   "row": 43,
+   "list_name": "Delantal Urban Bitter",
+   "supplier": "Full Complement",
+   "sku": "UNI-P047",
+   "name": "Delantal Urban Bitter",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 31200,
+    "10": 29640,
+    "20": 28158,
+    "50": 26750
+   },
+   "con_iva": {
+    "5": 37752,
+    "10": 35864,
+    "20": 34071,
+    "50": 32368
+   }
+  },
+  {
+   "key": "UNI-P048",
+   "row": 44,
+   "list_name": "Delantal Urbam Whisky",
+   "supplier": "Full Complement",
+   "sku": "UNI-P048",
+   "name": "Delantal Urban Whisky",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 31200,
+    "10": 29640,
+    "20": 28158,
+    "50": 26750
+   },
+   "con_iva": {
+    "5": 37752,
+    "10": 35864,
+    "20": 34071,
+    "50": 32368
+   }
+  },
+  {
+   "key": "UNI-P049",
+   "row": 45,
+   "list_name": "Delantal Urban Campari",
+   "supplier": "Full Complement",
+   "sku": "UNI-P049",
+   "name": "Delantal Urban Campari",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 34400,
+    "10": 32680,
+    "20": 31046,
+    "50": 29494
+   },
+   "con_iva": {
+    "5": 41624,
+    "10": 39543,
+    "20": 37566,
+    "50": 35687
+   }
+  },
+  {
+   "key": "UNI-P050",
+   "row": 46,
+   "list_name": "Delantal Urban Tequila",
+   "supplier": "Full Complement",
+   "sku": "UNI-P050",
+   "name": "Delantal Urban Tequila",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 40000,
+    "10": 38000,
+    "20": 36100,
+    "50": 34295
+   },
+   "con_iva": {
+    "5": 48400,
+    "10": 45980,
+    "20": 43681,
+    "50": 41497
+   }
+  },
+  {
+   "key": "nuevo-delantal-aqua-repelente",
+   "row": 47,
+   "list_name": "Delantal Aqua repelente",
+   "supplier": "Full Complement",
+   "sku": "",
+   "name": "Delantal Aqua repelente",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 19520,
+    "10": 18544,
+    "20": 17617,
+    "50": 16736
+   },
+   "con_iva": {
+    "5": 23619,
+    "10": 22438,
+    "20": 21316,
+    "50": 20251
+   }
+  },
+  {
+   "key": "nuevo-delantal-cotton",
+   "row": 48,
+   "list_name": "Delantal Cotton",
+   "supplier": "Full Complement",
+   "sku": "",
+   "name": "Delantal Cotton",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 27200,
+    "10": 25840,
+    "20": 24548,
+    "50": 23321
+   },
+   "con_iva": {
+    "5": 32912,
+    "10": 31266,
+    "20": 29703,
+    "50": 28218
+   }
+  },
+  {
+   "key": "nuevo-delantal-pu-soft",
+   "row": 49,
+   "list_name": "Delantal Pu Soft",
+   "supplier": "Full Complement",
+   "sku": "",
+   "name": "Delantal PU Soft",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 25600,
+    "10": 24320,
+    "20": 23104,
+    "50": 21949
+   },
+   "con_iva": {
+    "5": 30976,
+    "10": 29427,
+    "20": 27956,
+    "50": 26558
+   }
+  },
+  {
+   "key": "nuevo-delantal-pvc-flex",
+   "row": 50,
+   "list_name": "Delantal pvc Flex",
+   "supplier": "Full Complement",
+   "sku": "",
+   "name": "Delantal PVC Flex",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 17600,
+    "10": 16720,
+    "20": 15884,
+    "50": 15090
+   },
+   "con_iva": {
+    "5": 21296,
+    "10": 20231,
+    "20": 19220,
+    "50": 18259
+   }
+  },
+  {
+   "key": "UNI-P051",
+   "row": 51,
+   "list_name": "Faldones Tropical mecanico",
+   "supplier": "Full Complement",
+   "sku": "UNI-P051",
+   "name": "Faldón tropical mecánico",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 8800,
+    "10": 8360,
+    "20": 7942,
+    "50": 7545
+   },
+   "con_iva": {
+    "5": 10648,
+    "10": 10116,
+    "20": 9610,
+    "50": 9129
+   }
+  },
+  {
+   "key": "UNI-P052",
+   "row": 52,
+   "list_name": "Faldon Jean",
+   "supplier": "Full Complement",
+   "sku": "UNI-P052",
+   "name": "Faldón de jean",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 17600,
+    "10": 16720,
+    "20": 15884,
+    "50": 15090
+   },
+   "con_iva": {
+    "5": 21296,
+    "10": 20231,
+    "20": 19220,
+    "50": 18259
+   }
+  },
+  {
+   "key": "UNI-P053",
+   "row": 53,
+   "list_name": "Faldon Gabardina",
+   "supplier": "Full Complement",
+   "sku": "UNI-P053",
+   "name": "Faldón de gabardina",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 18400,
+    "10": 17480,
+    "20": 16606,
+    "50": 15776
+   },
+   "con_iva": {
+    "5": 22264,
+    "10": 21151,
+    "20": 20093,
+    "50": 19089
+   }
+  },
+  {
+   "key": "UNI-P054",
+   "row": 54,
+   "list_name": "Faldon Mistela",
+   "supplier": "full Complement",
+   "sku": "UNI-P054",
+   "name": "Faldón Mistela",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 20800,
+    "10": 19760,
+    "20": 18772,
+    "50": 17833
+   },
+   "con_iva": {
+    "5": 25168,
+    "10": 23910,
+    "20": 22714,
+    "50": 21578
+   }
+  },
+  {
+   "key": "UNI-P055",
+   "row": 55,
+   "list_name": "Faldon Urban Jean",
+   "supplier": "full Complement",
+   "sku": "UNI-P055",
+   "name": "Faldón Urban Jean",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 26400,
+    "10": 25080,
+    "20": 23826,
+    "50": 22635
+   },
+   "con_iva": {
+    "5": 31944,
+    "10": 30347,
+    "20": 28829,
+    "50": 27388
+   }
+  },
+  {
+   "key": "UNI-P056",
+   "row": 56,
+   "list_name": "Chaqueta Arciel Clasica",
+   "supplier": "full Complement",
+   "sku": "UNI-P056",
+   "name": "Chaqueta Arciel clásica",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 61600,
+    "10": 58520,
+    "20": 55594,
+    "50": 52814
+   },
+   "con_iva": {
+    "5": 74536,
+    "10": 70809,
+    "20": 67269,
+    "50": 63905
+   }
+  },
+  {
+   "key": "UNI-P057",
+   "row": 57,
+   "list_name": "Chaqueta Mao Clasica",
+   "supplier": "full Complement",
+   "sku": "UNI-P057",
+   "name": "Chaqueta Mao clásica",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 59200,
+    "10": 56240,
+    "20": 53428,
+    "50": 50757
+   },
+   "con_iva": {
+    "5": 71632,
+    "10": 68050,
+    "20": 64648,
+    "50": 61415
+   }
+  },
+  {
+   "key": "UNI-P058",
+   "row": 58,
+   "list_name": "Chaqueta Gabardina Clasica",
+   "supplier": "full Complement",
+   "sku": "UNI-P058",
+   "name": "Chaqueta de gabardina clásica",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 90400,
+    "10": 85880,
+    "20": 81586,
+    "50": 77507
+   },
+   "con_iva": {
+    "5": 109384,
+    "10": 103915,
+    "20": 98719,
+    "50": 93783
+   }
+  },
+  {
+   "key": "UNI-P059",
+   "row": 59,
+   "list_name": "Chaqueta Gabardina B/E",
+   "supplier": "full Complement",
+   "sku": "UNI-P059",
+   "name": "Chaqueta de gabardina B/E",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 89600,
+    "10": 85120,
+    "20": 80864,
+    "50": 76821
+   },
+   "con_iva": {
+    "5": 108416,
+    "10": 102995,
+    "20": 97845,
+    "50": 92953
+   }
+  },
+  {
+   "key": "UNI-P060",
+   "row": 60,
+   "list_name": "Chaqueta escote V",
+   "supplier": "full Complement",
+   "sku": "UNI-P060",
+   "name": "Chaqueta escote V",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 42400,
+    "10": 40280,
+    "20": 38266,
+    "50": 36353
+   },
+   "con_iva": {
+    "5": 51304,
+    "10": 48739,
+    "20": 46302,
+    "50": 43987
+   }
+  },
+  {
+   "key": "nuevo-chaqueta-air-respirable",
+   "row": 61,
+   "list_name": "Chaqueta AIR respirable",
+   "supplier": "full Complement",
+   "sku": "",
+   "name": "Chaqueta Air respirable",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 52000,
+    "10": 49400,
+    "20": 46930,
+    "50": 44584
+   },
+   "con_iva": {
+    "5": 62920,
+    "10": 59774,
+    "20": 56785,
+    "50": 53946
+   }
+  },
+  {
+   "key": "UNI-P061",
+   "row": 62,
+   "list_name": "Chaqueta Jean",
+   "supplier": "full Complement",
+   "sku": "UNI-P061",
+   "name": "Chaqueta de jean",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 83200,
+    "10": 79040,
+    "20": 75088,
+    "50": 71334
+   },
+   "con_iva": {
+    "5": 100672,
+    "10": 95638,
+    "20": 90856,
+    "50": 86314
+   }
+  },
+  {
+   "key": "UNI-P062",
+   "row": 63,
+   "list_name": "Chaqueta Celta",
+   "supplier": "full Complement",
+   "sku": "UNI-P062",
+   "name": "Chaqueta Celta",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 83200,
+    "10": 79040,
+    "20": 75088,
+    "50": 71334
+   },
+   "con_iva": {
+    "5": 100672,
+    "10": 95638,
+    "20": 90856,
+    "50": 86314
+   }
+  },
+  {
+   "key": "UNI-P104",
+   "row": 64,
+   "list_name": "Camisa Dama manga corta",
+   "supplier": "full Complement",
+   "sku": "UNI-P104",
+   "name": "Camisa de dama manga corta",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 36800,
+    "10": 34960,
+    "20": 33212,
+    "50": 31551
+   },
+   "con_iva": {
+    "5": 44528,
+    "10": 42302,
+    "20": 40187,
+    "50": 38177
+   }
+  },
+  {
+   "key": "UNI-P105",
+   "row": 65,
+   "list_name": "Camisa Dama manga 3/4",
+   "supplier": "Full Complement",
+   "sku": "UNI-P105",
+   "name": "Camisa de dama manga 3/4",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 38400,
+    "10": 36480,
+    "20": 34656,
+    "50": 32923
+   },
+   "con_iva": {
+    "5": 46464,
+    "10": 44141,
+    "20": 41934,
+    "50": 39837
+   }
+  },
+  {
+   "key": "UNI-P063",
+   "row": 66,
+   "list_name": "Camisa Dama manga larga",
+   "supplier": "Full Complement",
+   "sku": "UNI-P063",
+   "name": "Camisa de dama manga larga",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 40000,
+    "10": 38000,
+    "20": 36100,
+    "50": 34295
+   },
+   "con_iva": {
+    "5": 48400,
+    "10": 45980,
+    "20": 43681,
+    "50": 41497
+   }
+  },
+  {
+   "key": "UNI-P106",
+   "row": 67,
+   "list_name": "Camisa Hombre manga corta con bolsillo",
+   "supplier": "Full Complement",
+   "sku": "UNI-P106",
+   "name": "Camisa de hombre manga corta",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 43200,
+    "10": 41040,
+    "20": 38988,
+    "50": 37039
+   },
+   "con_iva": {
+    "5": 52272,
+    "10": 49658,
+    "20": 47175,
+    "50": 44817
+   }
+  },
+  {
+   "key": "UNI-P064",
+   "row": 68,
+   "list_name": "Camisa Hombre manga larga con bolsillo",
+   "supplier": "Full Complement",
+   "sku": "UNI-P064",
+   "name": "Camisa de hombre manga larga",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 44800,
+    "10": 42560,
+    "20": 40432,
+    "50": 38410
+   },
+   "con_iva": {
+    "5": 54208,
+    "10": 51498,
+    "20": 48923,
+    "50": 46477
+   }
+  },
+  {
+   "key": "UNI-P065",
+   "row": 69,
+   "list_name": "Pantalon Nautico",
+   "supplier": "Full Complement",
+   "sku": "UNI-P065",
+   "name": "Pantalón náutico",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 40000,
+    "10": 38000,
+    "20": 36100,
+    "50": 34295
+   },
+   "con_iva": {
+    "5": 48400,
+    "10": 45980,
+    "20": 43681,
+    "50": 41497
+   }
+  },
+  {
+   "key": "UNI-P066",
+   "row": 70,
+   "list_name": "Pantalon Pied de Poule",
+   "supplier": "Full Complement",
+   "sku": "UNI-P066",
+   "name": "Pantalón pied-de-poule",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 41600,
+    "10": 39520,
+    "20": 37544,
+    "50": 35667
+   },
+   "con_iva": {
+    "5": 50336,
+    "10": 47819,
+    "20": 45428,
+    "50": 43157
+   }
+  },
+  {
+   "key": "UNI-P067",
+   "row": 71,
+   "list_name": "Pantalon Rayado",
+   "supplier": "Full Complement",
+   "sku": "UNI-P067",
+   "name": "Pantalón rayado",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 43200,
+    "10": 41040,
+    "20": 38988,
+    "50": 37039
+   },
+   "con_iva": {
+    "5": 52272,
+    "10": 49658,
+    "20": 47175,
+    "50": 44817
+   }
+  },
+  {
+   "key": "UNI-P068",
+   "row": 72,
+   "list_name": "Pantalon Salon Hombre",
+   "supplier": "Full Complement",
+   "sku": "UNI-P068",
+   "name": "Pantalón de salón hombre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 41600,
+    "10": 39520,
+    "20": 37544,
+    "50": 35667
+   },
+   "con_iva": {
+    "5": 50336,
+    "10": 47819,
+    "20": 45428,
+    "50": 43157
+   }
+  },
+  {
+   "key": "UNI-P069",
+   "row": 73,
+   "list_name": "Pantalon Salon Mujer",
+   "supplier": "Full Complement",
+   "sku": "UNI-P069",
+   "name": "Pantalón de salón mujer",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 30400,
+    "10": 28880,
+    "20": 27436,
+    "50": 26064
+   },
+   "con_iva": {
+    "5": 36784,
+    "10": 34945,
+    "20": 33198,
+    "50": 31538
+   }
+  },
+  {
+   "key": "UNI-P070",
+   "row": 74,
+   "list_name": "Gorro Hongo Chef Gabardina",
+   "supplier": "Full Complement",
+   "sku": "UNI-P070",
+   "name": "Gorro hongo de chef de gabardina",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 12960,
+    "10": 12312,
+    "20": 11696,
+    "50": 11112
+   },
+   "con_iva": {
+    "5": 15682,
+    "10": 14898,
+    "20": 14153,
+    "50": 13445
+   }
+  },
+  {
+   "key": "UNI-P071",
+   "row": 75,
+   "list_name": "Gorro Pirata Tropical",
+   "supplier": "Full Complement",
+   "sku": "UNI-P071",
+   "name": "Gorro pirata tropical",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 8000,
+    "10": 7600,
+    "20": 7220,
+    "50": 6859
+   },
+   "con_iva": {
+    "5": 9680,
+    "10": 9196,
+    "20": 8736,
+    "50": 8299
+   }
+  },
+  {
+   "key": "UNI-P072",
+   "row": 76,
+   "list_name": "Bandana Tropical",
+   "supplier": "Full Complement",
+   "sku": "UNI-P072",
+   "name": "Bandana tropical",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 4800,
+    "10": 4560,
+    "20": 4332,
+    "50": 4115
+   },
+   "con_iva": {
+    "5": 5808,
+    "10": 5518,
+    "20": 5242,
+    "50": 4980
+   }
+  },
+  {
+   "key": "UNI-P073",
+   "row": 77,
+   "list_name": "Gorro Pirata Jean",
+   "supplier": "Full Complement",
+   "sku": "UNI-P073",
+   "name": "Gorro pirata de jean",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 9600,
+    "10": 9120,
+    "20": 8664,
+    "50": 8231
+   },
+   "con_iva": {
+    "5": 11616,
+    "10": 11035,
+    "20": 10483,
+    "50": 9959
+   }
+  },
+  {
+   "key": "UNI-P074",
+   "row": 78,
+   "list_name": "Calzado Comfort",
+   "supplier": "Full Complement",
+   "sku": "UNI-P074",
+   "name": "Calzado Comfort",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 41600,
+    "10": 39520,
+    "20": 37544,
+    "50": 35667
+   },
+   "con_iva": {
+    "5": 50336,
+    "10": 47819,
+    "20": 45428,
+    "50": 43157
+   }
+  },
+  {
+   "key": "UNI-P075",
+   "row": 79,
+   "list_name": "Calzado Comfort Antideslizante",
+   "supplier": "Full Complement",
+   "sku": "UNI-P075",
+   "name": "Calzado Comfort antideslizante",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 48000,
+    "10": 45600,
+    "20": 43320,
+    "50": 41154
+   },
+   "con_iva": {
+    "5": 58080,
+    "10": 55176,
+    "20": 52417,
+    "50": 49796
+   }
+  },
+  {
+   "key": "UNI-P076",
+   "row": 80,
+   "list_name": "Calzado Antideslizante",
+   "supplier": "Full Complement",
+   "sku": "UNI-P076",
+   "name": "Calzado antideslizante",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 46400,
+    "10": 44080,
+    "20": 41876,
+    "50": 39782
+   },
+   "con_iva": {
+    "5": 56144,
+    "10": 53337,
+    "20": 50670,
+    "50": 48136
+   }
+  },
+  {
+   "key": "UNI-P077",
+   "row": 81,
+   "list_name": "Botin Dielectrico de seguridad con puntera de acero",
+   "supplier": "Full Complement",
+   "sku": "UNI-P077",
+   "name": "Botín dieléctrico",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 94400,
+    "10": 89680,
+    "20": 85196,
+    "50": 80936
+   },
+   "con_iva": {
+    "5": 114224,
+    "10": 108513,
+    "20": 103087,
+    "50": 97933
+   }
+  },
+  {
+   "key": "UNI-P078",
+   "row": 82,
+   "list_name": "Zapato Dielectrico de seguridad con puntera de acero",
+   "supplier": "Full Complement",
+   "sku": "UNI-P078",
+   "name": "Zapato dieléctrico",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 91200,
+    "10": 86640,
+    "20": 82308,
+    "50": 78193
+   },
+   "con_iva": {
+    "5": 110352,
+    "10": 104834,
+    "20": 99593,
+    "50": 94613
+   }
+  },
+  {
+   "key": "nuevo-gorra-6-gajos-de-gabardina",
+   "row": 84,
+   "list_name": "Gorra 6 gajos",
+   "supplier": "Segurola",
+   "sku": "",
+   "name": "Gorra 6 gajos de gabardina",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 8500,
+    "10": 8075,
+    "20": 7671,
+    "50": 7288
+   },
+   "con_iva": {
+    "5": 10285,
+    "10": 9771,
+    "20": 9282,
+    "50": 8818
+   }
+  },
+  {
+   "key": "nuevo-gorra-6-gajos-de-microfibra",
+   "row": 85,
+   "list_name": "Gorra 6 gajos microfibra G-48",
+   "supplier": "Segurola",
+   "sku": "",
+   "name": "Gorra 6 gajos de microfibra",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 8500,
+    "10": 8075,
+    "20": 7671,
+    "50": 7288
+   },
+   "con_iva": {
+    "5": 10285,
+    "10": 9771,
+    "20": 9282,
+    "50": 8818
+   }
+  },
+  {
+   "key": "nuevo-pilusos-de-gabardina",
+   "row": 86,
+   "list_name": "Pilusos Gabardina",
+   "supplier": "Segurola",
+   "sku": "",
+   "name": "Pilusos de gabardina",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 11900,
+    "10": 11305,
+    "20": 10740,
+    "50": 10203
+   },
+   "con_iva": {
+    "5": 14399,
+    "10": 13679,
+    "20": 12995,
+    "50": 12345
+   }
+  },
+  {
+   "key": "UNI-P085",
+   "row": 87,
+   "list_name": "Gorra Vintage",
+   "supplier": "Segurola",
+   "sku": "UNI-P085",
+   "name": "Gorra vintage básica",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 13600,
+    "10": 12920,
+    "20": 12274,
+    "50": 11660
+   },
+   "con_iva": {
+    "5": 16456,
+    "10": 15633,
+    "20": 14852,
+    "50": 14109
+   }
+  },
+  {
+   "key": "nuevo-australiano-de-gabardina",
+   "row": 88,
+   "list_name": "Australiano Gabardina",
+   "supplier": "Segurola",
+   "sku": "",
+   "name": "Australiano de gabardina",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 14450,
+    "10": 13728,
+    "20": 13041,
+    "50": 12389
+   },
+   "con_iva": {
+    "5": 17485,
+    "10": 16610,
+    "20": 15780,
+    "50": 14991
+   }
+  },
+  {
+   "key": "UNI-P110",
+   "row": 89,
+   "list_name": "Alpargatas",
+   "supplier": "Resero",
+   "sku": "UNI-P110",
+   "name": "Alpargatas",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 15200,
+    "10": 14440,
+    "20": 13718,
+    "50": 13032
+   },
+   "con_iva": {
+    "5": 18392,
+    "10": 17472,
+    "20": 16599,
+    "50": 15769
+   }
+  },
+  {
+   "key": "UNI-P111",
+   "row": 90,
+   "list_name": "Boinas de hilo",
+   "supplier": "Resero",
+   "sku": "UNI-P111",
+   "name": "Boinas de hilo",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 14250,
+    "10": 13538,
+    "20": 12861,
+    "50": 12218
+   },
+   "con_iva": {
+    "5": 17243,
+    "10": 16380,
+    "20": 15561,
+    "50": 14783
+   }
+  },
+  {
+   "key": "UNI-P112",
+   "row": 92,
+   "list_name": "Pantalon sastrero dama mod. Mora",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P112",
+   "name": "Pantalón sastrero de dama Mora",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 49600,
+    "10": 47120,
+    "20": 44764,
+    "50": 42526
+   },
+   "con_iva": {
+    "5": 60016,
+    "10": 57015,
+    "20": 54164,
+    "50": 51456
+   }
+  },
+  {
+   "key": "UNI-P114",
+   "row": 93,
+   "list_name": "Saco dama mod. Mora",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P114",
+   "name": "Saco de dama Mora",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 86400,
+    "10": 82080,
+    "20": 77976,
+    "50": 74077
+   },
+   "con_iva": {
+    "5": 104544,
+    "10": 99317,
+    "20": 94351,
+    "50": 89633
+   }
+  },
+  {
+   "key": "UNI-P130",
+   "row": 94,
+   "list_name": "Pantalon sastrero dama mod. Mora T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P130",
+   "name": "Pantalón sastrero de dama Mora talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 60800,
+    "10": 57760,
+    "20": 54872,
+    "50": 52128
+   },
+   "con_iva": {
+    "5": 73568,
+    "10": 69890,
+    "20": 66395,
+    "50": 63075
+   }
+  },
+  {
+   "key": "UNI-P131",
+   "row": 95,
+   "list_name": "Saco dama mod. Mora T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P131",
+   "name": "Saco de dama Mora talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 102400,
+    "10": 97280,
+    "20": 92416,
+    "50": 87795
+   },
+   "con_iva": {
+    "5": 123904,
+    "10": 117709,
+    "20": 111823,
+    "50": 106232
+   }
+  },
+  {
+   "key": "UNI-P115",
+   "row": 96,
+   "list_name": "Falda",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P115",
+   "name": "Falda",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 49600,
+    "10": 47120,
+    "20": 44764,
+    "50": 42526
+   },
+   "con_iva": {
+    "5": 60016,
+    "10": 57015,
+    "20": 54164,
+    "50": 51456
+   }
+  },
+  {
+   "key": "UNI-P132",
+   "row": 97,
+   "list_name": "Falda T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P132",
+   "name": "Falda talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 62400,
+    "10": 59280,
+    "20": 56316,
+    "50": 53500
+   },
+   "con_iva": {
+    "5": 75504,
+    "10": 71729,
+    "20": 68142,
+    "50": 64735
+   }
+  },
+  {
+   "key": "UNI-P133",
+   "row": 98,
+   "list_name": "Pantalon vestir dama mod. Venecia",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P133",
+   "name": "Pantalón de vestir de dama Venecia",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 81600,
+    "10": 77520,
+    "20": 73644,
+    "50": 69962
+   },
+   "con_iva": {
+    "5": 98736,
+    "10": 93799,
+    "20": 89109,
+    "50": 84654
+   }
+  },
+  {
+   "key": "UNI-P134",
+   "row": 99,
+   "list_name": "Saco dama mod. Venecia",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P134",
+   "name": "Saco de dama Venecia",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 110400,
+    "10": 104880,
+    "20": 99636,
+    "50": 94654
+   },
+   "con_iva": {
+    "5": 133584,
+    "10": 126905,
+    "20": 120560,
+    "50": 114532
+   }
+  },
+  {
+   "key": "UNI-P135",
+   "row": 100,
+   "list_name": "Pantalon vestir dama mod. Venecia T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P135",
+   "name": "Pantalón de vestir de dama Venecia talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 97600,
+    "10": 92720,
+    "20": 88084,
+    "50": 83680
+   },
+   "con_iva": {
+    "5": 118096,
+    "10": 112191,
+    "20": 106582,
+    "50": 101253
+   }
+  },
+  {
+   "key": "UNI-P136",
+   "row": 101,
+   "list_name": "Saco vestir dama mod. Venecia T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P136",
+   "name": "Saco de dama Venecia talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 132800,
+    "10": 126160,
+    "20": 119852,
+    "50": 113859
+   },
+   "con_iva": {
+    "5": 160688,
+    "10": 152654,
+    "20": 145021,
+    "50": 137770
+   }
+  },
+  {
+   "key": "UNI-P137",
+   "row": 102,
+   "list_name": "Cardigan",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P137",
+   "name": "Cardigan",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 59200,
+    "10": 56240,
+    "20": 53428,
+    "50": 50757
+   },
+   "con_iva": {
+    "5": 71632,
+    "10": 68050,
+    "20": 64648,
+    "50": 61415
+   }
+  },
+  {
+   "key": "UNI-P123",
+   "row": 103,
+   "list_name": "Sobretodo paño Velour dama",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P123",
+   "name": "Sobretodo de paño Velour de dama",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 172800,
+    "10": 164160,
+    "20": 155952,
+    "50": 148154
+   },
+   "con_iva": {
+    "5": 209088,
+    "10": 198634,
+    "20": 188702,
+    "50": 179267
+   }
+  },
+  {
+   "key": "UNI-P138",
+   "row": 104,
+   "list_name": "Montgomery paño Velour dama",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P138",
+   "name": "Montgomery de paño Velour de dama",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 172800,
+    "10": 164160,
+    "20": 155952,
+    "50": 148154
+   },
+   "con_iva": {
+    "5": 209088,
+    "10": 198634,
+    "20": 188702,
+    "50": 179267
+   }
+  },
+  {
+   "key": "UNI-P139",
+   "row": 105,
+   "list_name": "Camisas dama tela Poplin manga corta- larga -3/4",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P139",
+   "name": "Camisa de dama de poplín",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 44800,
+    "10": 42560,
+    "20": 40432,
+    "50": 38410
+   },
+   "con_iva": {
+    "5": 54208,
+    "10": 51498,
+    "20": 48923,
+    "50": 46477
+   }
+  },
+  {
+   "key": "UNI-P140",
+   "row": 106,
+   "list_name": "Camisas dama tela Poplin T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P140",
+   "name": "Camisa de dama de poplín talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 52800,
+    "10": 50160,
+    "20": 47652,
+    "50": 45269
+   },
+   "con_iva": {
+    "5": 63888,
+    "10": 60694,
+    "20": 57659,
+    "50": 54776
+   }
+  },
+  {
+   "key": "UNI-P141",
+   "row": 107,
+   "list_name": "Camisas dama tela Poplin T.Super.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P141",
+   "name": "Camisa de dama de poplín talle súper especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 64000,
+    "10": 60800,
+    "20": 57760,
+    "50": 54872
+   },
+   "con_iva": {
+    "5": 77440,
+    "10": 73568,
+    "20": 69890,
+    "50": 66395
+   }
+  },
+  {
+   "key": "UNI-P113",
+   "row": 108,
+   "list_name": "Chacaleco dama",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P113",
+   "name": "Chaleco de dama",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 68800,
+    "10": 65360,
+    "20": 62092,
+    "50": 58987
+   },
+   "con_iva": {
+    "5": 83248,
+    "10": 79086,
+    "20": 75131,
+    "50": 71375
+   }
+  },
+  {
+   "key": "UNI-P116",
+   "row": 109,
+   "list_name": "Pantalon hombre tropical sastrero mod. Milano",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P116",
+   "name": "Pantalón de hombre Milano",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 64000,
+    "10": 60800,
+    "20": 57760,
+    "50": 54872
+   },
+   "con_iva": {
+    "5": 77440,
+    "10": 73568,
+    "20": 69890,
+    "50": 66395
+   }
+  },
+  {
+   "key": "UNI-P117",
+   "row": 110,
+   "list_name": "Saco hombre tropical sastreo mod. Milano",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P117",
+   "name": "Saco de hombre Milano",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 89600,
+    "10": 85120,
+    "20": 80864,
+    "50": 76821
+   },
+   "con_iva": {
+    "5": 108416,
+    "10": 102995,
+    "20": 97845,
+    "50": 92953
+   }
+  },
+  {
+   "key": "UNI-P142",
+   "row": 111,
+   "list_name": "Pantalon hombre tropical sastrero mod. Milano T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P142",
+   "name": "Pantalón de hombre Milano talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 73600,
+    "10": 69920,
+    "20": 66424,
+    "50": 63103
+   },
+   "con_iva": {
+    "5": 89056,
+    "10": 84603,
+    "20": 80373,
+    "50": 76354
+   }
+  },
+  {
+   "key": "UNI-P143",
+   "row": 112,
+   "list_name": "Saco hombre tropical sastrero mod. Milano T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P143",
+   "name": "Saco de hombre Milano talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 105600,
+    "10": 100320,
+    "20": 95304,
+    "50": 90539
+   },
+   "con_iva": {
+    "5": 127776,
+    "10": 121387,
+    "20": 115318,
+    "50": 109552
+   }
+  },
+  {
+   "key": "UNI-P144",
+   "row": 113,
+   "list_name": "Pantalon hombre Alpaca mod. Turin",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P144",
+   "name": "Pantalón de hombre Turín",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 97600,
+    "10": 92720,
+    "20": 88084,
+    "50": 83680
+   },
+   "con_iva": {
+    "5": 118096,
+    "10": 112191,
+    "20": 106582,
+    "50": 101253
+   }
+  },
+  {
+   "key": "UNI-P145",
+   "row": 114,
+   "list_name": "Saco hombre Alpaca mod. Turin",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P145",
+   "name": "Saco de hombre Turín",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 160000,
+    "10": 152000,
+    "20": 144400,
+    "50": 137180
+   },
+   "con_iva": {
+    "5": 193600,
+    "10": 183920,
+    "20": 174724,
+    "50": 165988
+   }
+  },
+  {
+   "key": "UNI-P146",
+   "row": 115,
+   "list_name": "Pantalon hombre Alpaca mod. Turin T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P146",
+   "name": "Pantalón de hombre Turín talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 118400,
+    "10": 112480,
+    "20": 106856,
+    "50": 101513
+   },
+   "con_iva": {
+    "5": 143264,
+    "10": 136101,
+    "20": 129296,
+    "50": 122831
+   }
+  },
+  {
+   "key": "UNI-P147",
+   "row": 116,
+   "list_name": "Saco hombre Alpaca mod.Turin T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P147",
+   "name": "Saco de hombre Turín talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 190400,
+    "10": 180880,
+    "20": 171836,
+    "50": 163244
+   },
+   "con_iva": {
+    "5": 230384,
+    "10": 218865,
+    "20": 207922,
+    "50": 197525
+   }
+  },
+  {
+   "key": "nuevo-pantalon-de-hombre-capri",
+   "row": 117,
+   "list_name": "Pantalon hombrre Alpaca mod. Capri",
+   "supplier": "Caetano Factory",
+   "sku": "",
+   "name": "Pantalón de hombre Capri",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 96000,
+    "10": 91200,
+    "20": 86640,
+    "50": 82308
+   },
+   "con_iva": {
+    "5": 116160,
+    "10": 110352,
+    "20": 104834,
+    "50": 99593
+   }
+  },
+  {
+   "key": "nuevo-saco-de-hombre-capri",
+   "row": 118,
+   "list_name": "Saco hombre Alpaca mod. Capri",
+   "supplier": "Caetano Factory",
+   "sku": "",
+   "name": "Saco de hombre Capri",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 193600,
+    "10": 183920,
+    "20": 174724,
+    "50": 165988
+   },
+   "con_iva": {
+    "5": 234256,
+    "10": 222543,
+    "20": 211416,
+    "50": 200845
+   }
+  },
+  {
+   "key": "nuevo-pantalon-de-hombre-capri-talle-especial",
+   "row": 119,
+   "list_name": "Pantalon hombrre Alpaca mod. Capri T.E",
+   "supplier": "Caetano Factory",
+   "sku": "",
+   "name": "Pantalón de hombre Capri talle especial",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 110400,
+    "10": 104880,
+    "20": 99636,
+    "50": 94654
+   },
+   "con_iva": {
+    "5": 133584,
+    "10": 126905,
+    "20": 120560,
+    "50": 114532
+   }
+  },
+  {
+   "key": "nuevo-saco-de-hombre-capri-talle-especial",
+   "row": 120,
+   "list_name": "Saco hombre Alpaca mod. Capri T.E",
+   "supplier": "Caetano Factory",
+   "sku": "",
+   "name": "Saco de hombre Capri talle especial",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 233600,
+    "10": 221920,
+    "20": 210824,
+    "50": 200283
+   },
+   "con_iva": {
+    "5": 282656,
+    "10": 268523,
+    "20": 255097,
+    "50": 242342
+   }
+  },
+  {
+   "key": "UNI-P118",
+   "row": 121,
+   "list_name": "Chaleco hombre",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P118",
+   "name": "Chaleco hombre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 62400,
+    "10": 59280,
+    "20": 56316,
+    "50": 53500
+   },
+   "con_iva": {
+    "5": 75504,
+    "10": 71729,
+    "20": 68142,
+    "50": 64735
+   }
+  },
+  {
+   "key": "UNI-P148",
+   "row": 122,
+   "list_name": "Chaleco hombre T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P148",
+   "name": "Chaleco de hombre talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 68800,
+    "10": 65360,
+    "20": 62092,
+    "50": 58987
+   },
+   "con_iva": {
+    "5": 83248,
+    "10": 79086,
+    "20": 75131,
+    "50": 71375
+   }
+  },
+  {
+   "key": "UNI-P119",
+   "row": 123,
+   "list_name": "Camisa hombre de vestir CLASICA",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P119",
+   "name": "Camisa clásica de hombre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 49600,
+    "10": 47120,
+    "20": 44764,
+    "50": 42526
+   },
+   "con_iva": {
+    "5": 60016,
+    "10": 57015,
+    "20": 54164,
+    "50": 51456
+   }
+  },
+  {
+   "key": "UNI-P120",
+   "row": 124,
+   "list_name": "Camisa hombre Talle especial CLASICA T.E",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P120",
+   "name": "Camisa clásica de hombre talle especial",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 56000,
+    "10": 53200,
+    "20": 50540,
+    "50": 48013
+   },
+   "con_iva": {
+    "5": 67760,
+    "10": 64372,
+    "20": 61153,
+    "50": 58096
+   }
+  },
+  {
+   "key": "UNI-P149",
+   "row": 125,
+   "list_name": "Camisa hombre de vestir ENTALLADA",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P149",
+   "name": "Camisa entallada de hombre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 49600,
+    "10": 47120,
+    "20": 44764,
+    "50": 42526
+   },
+   "con_iva": {
+    "5": 60016,
+    "10": 57015,
+    "20": 54164,
+    "50": 51456
+   }
+  },
+  {
+   "key": "UNI-P150",
+   "row": 126,
+   "list_name": "Sweater",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P150",
+   "name": "Sweater de hombre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 57600,
+    "10": 54720,
+    "20": 51984,
+    "50": 49385
+   },
+   "con_iva": {
+    "5": 69696,
+    "10": 66211,
+    "20": 62901,
+    "50": 59756
+   }
+  },
+  {
+   "key": "UNI-P122",
+   "row": 127,
+   "list_name": "Sobretodo de paño hombre",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P122",
+   "name": "Sobretodo de paño de hombre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 158400,
+    "10": 150480,
+    "20": 142956,
+    "50": 135808
+   },
+   "con_iva": {
+    "5": 191664,
+    "10": 182081,
+    "20": 172977,
+    "50": 164328
+   }
+  },
+  {
+   "key": "UNI-P151",
+   "row": 128,
+   "list_name": "Montgomery hombre",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P151",
+   "name": "Montgomery hombre",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 158400,
+    "10": 150480,
+    "20": 142956,
+    "50": 135808
+   },
+   "con_iva": {
+    "5": 191664,
+    "10": 182081,
+    "20": 172977,
+    "50": 164328
+   }
+  },
+  {
+   "key": "UNI-P121",
+   "row": 129,
+   "list_name": "Corbata",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P121",
+   "name": "Corbata",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 16000,
+    "10": 15200,
+    "20": 14440,
+    "50": 13718
+   },
+   "con_iva": {
+    "5": 19360,
+    "10": 18392,
+    "20": 17472,
+    "50": 16599
+   }
+  },
+  {
+   "key": "UNI-P152",
+   "row": 130,
+   "list_name": "Cinturon cuero ecologico clasico",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P152",
+   "name": "Cinturón clásico de cuero ecológico",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 24000,
+    "10": 22800,
+    "20": 21660,
+    "50": 20577
+   },
+   "con_iva": {
+    "5": 29040,
+    "10": 27588,
+    "20": 26209,
+    "50": 24898
+   }
+  },
+  {
+   "key": "UNI-P153",
+   "row": 131,
+   "list_name": "cinturon reversible de cuero genuino",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P153",
+   "name": "Cinturón reversible de cuero genuino",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 43200,
+    "10": 41040,
+    "20": 38988,
+    "50": 37039
+   },
+   "con_iva": {
+    "5": 52272,
+    "10": 49658,
+    "20": 47175,
+    "50": 44817
+   }
+  },
+  {
+   "key": "UNI-P154",
+   "row": 132,
+   "list_name": "Zapato mod. MONACO",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P154",
+   "name": "Zapato Mónaco",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 73600,
+    "10": 69920,
+    "20": 66424,
+    "50": 63103
+   },
+   "con_iva": {
+    "5": 89056,
+    "10": 84603,
+    "20": 80373,
+    "50": 76354
+   }
+  },
+  {
+   "key": "UNI-P155",
+   "row": 133,
+   "list_name": "Zapato mod. BERLIN",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P155",
+   "name": "Zapato Berlín",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 73600,
+    "10": 69920,
+    "20": 66424,
+    "50": 63103
+   },
+   "con_iva": {
+    "5": 89056,
+    "10": 84603,
+    "20": 80373,
+    "50": 76354
+   }
+  },
+  {
+   "key": "UNI-P156",
+   "row": 134,
+   "list_name": "Zapatp mod. Londres",
+   "supplier": "Caetano Factory",
+   "sku": "UNI-P156",
+   "name": "Zapato Londres",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 73600,
+    "10": 69920,
+    "20": 66424,
+    "50": 63103
+   },
+   "con_iva": {
+    "5": 89056,
+    "10": 84603,
+    "20": 80373,
+    "50": 76354
+   }
+  },
+  {
+   "key": "UNI-P038",
+   "row": 136,
+   "list_name": "Ambo Medica Clasico",
+   "supplier": "Ambossalud Melisa",
+   "sku": "UNI-P038",
+   "name": "Ambo médico clásico",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 59200,
+    "10": 56240,
+    "20": 53428,
+    "50": 50757
+   },
+   "con_iva": {
+    "5": 71632,
+    "10": 68050,
+    "20": 64648,
+    "50": 61415
+   }
+  },
+  {
+   "key": "UNI-P124",
+   "row": 137,
+   "list_name": "Ambo medico Runa",
+   "supplier": "Ambossalud Melisa",
+   "sku": "UNI-P124",
+   "name": "Ambo médico Runa",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 60800,
+    "10": 57760,
+    "20": 54872,
+    "50": 52128
+   },
+   "con_iva": {
+    "5": 73568,
+    "10": 69890,
+    "20": 66395,
+    "50": 63075
+   }
+  },
+  {
+   "key": "UNI-P125",
+   "row": 138,
+   "list_name": "Ambo medico Amba",
+   "supplier": "Ambossalud Melisa",
+   "sku": "UNI-P125",
+   "name": "Ambo médico Amba",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 62400,
+    "10": 59280,
+    "20": 56316,
+    "50": 53500
+   },
+   "con_iva": {
+    "5": 75504,
+    "10": 71729,
+    "20": 68142,
+    "50": 64735
+   }
+  },
+  {
+   "key": "UNI-P126",
+   "row": 139,
+   "list_name": "Ambo medico Milo",
+   "supplier": "Ambossalud Melisa",
+   "sku": "UNI-P126",
+   "name": "Ambo médico Milo",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 73600,
+    "10": 69920,
+    "20": 66424,
+    "50": 63103
+   },
+   "con_iva": {
+    "5": 89056,
+    "10": 84603,
+    "20": 80373,
+    "50": 76354
+   }
+  },
+  {
+   "key": "UNI-P127",
+   "row": 140,
+   "list_name": "Ambo medico Mao",
+   "supplier": "Ambossalud Melisa",
+   "sku": "UNI-P127",
+   "name": "Ambo médico Mao",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 68800,
+    "10": 65360,
+    "20": 62092,
+    "50": 58987
+   },
+   "con_iva": {
+    "5": 83248,
+    "10": 79086,
+    "20": 75131,
+    "50": 71375
+   }
+  },
+  {
+   "key": "nuevo-ambo-medico-premium-flex",
+   "row": 141,
+   "list_name": "Ambo medico PREMIUM FLEX",
+   "supplier": "Ambossalud Melisa",
+   "sku": "",
+   "name": "Ambo médico Premium Flex",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 89600,
+    "10": 85120,
+    "20": 80864,
+    "50": 76821
+   },
+   "con_iva": {
+    "5": 108416,
+    "10": 102995,
+    "20": 97845,
+    "50": 92953
+   }
+  },
+  {
+   "key": "UNI-P128",
+   "row": 142,
+   "list_name": "Chaleco Trucker",
+   "supplier": "Full Complement",
+   "sku": "UNI-P128",
+   "name": "Chaleco Trucker",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 75200,
+    "10": 71440,
+    "20": 67868,
+    "50": 64475
+   },
+   "con_iva": {
+    "5": 90992,
+    "10": 86442,
+    "20": 82120,
+    "50": 78014
+   }
+  },
+  {
+   "key": "UNI-P129",
+   "row": 143,
+   "list_name": "Campera Trucker",
+   "supplier": "Full Complement",
+   "sku": "UNI-P129",
+   "name": "Campera Trucker",
+   "is_new": false,
+   "note": "",
+   "sin_iva": {
+    "5": 96000,
+    "10": 91200,
+    "20": 86640,
+    "50": 82308
+   },
+   "con_iva": {
+    "5": 116160,
+    "10": 110352,
+    "20": 104834,
+    "50": 99593
+   }
+  },
+  {
+   "key": "nuevo-camperon-anorak-trucker",
+   "row": 145,
+   "list_name": "Camperon Clasico ANORAK Trucker (negro-azul-blanco-naranja)",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Camperón Anorak Trucker",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 45152,
+    "10": 42894,
+    "20": 40750,
+    "50": 38712
+   },
+   "con_iva": {
+    "5": 54634,
+    "10": 51902,
+    "20": 49307,
+    "50": 46842
+   }
+  },
+  {
+   "key": "nuevo-campera-trucker-pampero",
+   "row": 146,
+   "list_name": "Campero Trucker PAMPERO Negro-azul marino-blanco-naranja",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Campera Trucker Pampero",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 51765,
+    "10": 49177,
+    "20": 46718,
+    "50": 44382
+   },
+   "con_iva": {
+    "5": 62636,
+    "10": 59504,
+    "20": 56529,
+    "50": 53702
+   }
+  },
+  {
+   "key": "nuevo-campera-minero",
+   "row": 147,
+   "list_name": "Camperon ANDES Minero Tracker (Negro-azul-rojo)",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Campera minero",
+   "is_new": true,
+   "note": "La lista dice «Camperón ANDES Minero Tracker». Hay otro: «Camperón Minero PAMPERO» (se crea aparte).",
+   "sin_iva": {
+    "5": 90100,
+    "10": 85595,
+    "20": 81315,
+    "50": 77249
+   },
+   "con_iva": {
+    "5": 109021,
+    "10": 103570,
+    "20": 98391,
+    "50": 93472
+   }
+  },
+  {
+   "key": "nuevo-camperon-minero-pampero",
+   "row": 148,
+   "list_name": "Camperon Minero (Negro-azul-rojo) PAMPERO",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Camperón Minero Pampero",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 96373,
+    "10": 91554,
+    "20": 86977,
+    "50": 82628
+   },
+   "con_iva": {
+    "5": 116611,
+    "10": 110781,
+    "20": 105242,
+    "50": 99980
+   }
+  },
+  {
+   "key": "nuevo-campera-de-gabardina",
+   "row": 149,
+   "list_name": "Camperon gabardina 8onz Azul marino",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Campera de gabardina",
+   "is_new": true,
+   "note": "La lista dice «Camperón gabardina 8 oz azul marino».",
+   "sin_iva": {
+    "5": 85000,
+    "10": 80750,
+    "20": 76713,
+    "50": 72877
+   },
+   "con_iva": {
+    "5": 102850,
+    "10": 97708,
+    "20": 92822,
+    "50": 88181
+   }
+  },
+  {
+   "key": "nuevo-camperon-sur-softshell",
+   "row": 150,
+   "list_name": "Camperon SUR Softshell (Negro-azul)",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Camperón Sur Softshell",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 65705,
+    "10": 62420,
+    "20": 59299,
+    "50": 56334
+   },
+   "con_iva": {
+    "5": 79503,
+    "10": 75528,
+    "20": 71752,
+    "50": 68164
+   }
+  },
+  {
+   "key": "nuevo-campera-corta-trucker",
+   "row": 151,
+   "list_name": "Campera corta Trucker azul-negro",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Campera corta Trucker",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 42993,
+    "10": 40843,
+    "20": 38801,
+    "50": 36861
+   },
+   "con_iva": {
+    "5": 52022,
+    "10": 49420,
+    "20": 46949,
+    "50": 44602
+   }
+  },
+  {
+   "key": "nuevo-pantalon-trucker",
+   "row": 153,
+   "list_name": "Pantalon Trucker Azul marino",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Pantalón Trucker",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 49640,
+    "10": 47158,
+    "20": 44800,
+    "50": 42560
+   },
+   "con_iva": {
+    "5": 60064,
+    "10": 57061,
+    "20": 54208,
+    "50": 51498
+   }
+  },
+  {
+   "key": "nuevo-mameluco-trucker",
+   "row": 154,
+   "list_name": "Mameluco Trucker Azul marino",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Mameluco Trucker",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 90950,
+    "10": 86403,
+    "20": 82082,
+    "50": 77978
+   },
+   "con_iva": {
+    "5": 110050,
+    "10": 104547,
+    "20": 99320,
+    "50": 94354
+   }
+  },
+  {
+   "key": "nuevo-campera-soft-shell",
+   "row": 156,
+   "list_name": "Campera 2020 Softshell azul-negra-gris",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Campera Soft Shell",
+   "is_new": true,
+   "note": "La lista dice «Campera 2020 Softshell».",
+   "sin_iva": {
+    "5": 59874,
+    "10": 56880,
+    "20": 54036,
+    "50": 51334
+   },
+   "con_iva": {
+    "5": 72448,
+    "10": 68825,
+    "20": 65384,
+    "50": 62115
+   }
+  },
+  {
+   "key": "nuevo-chaleco-soft-shell",
+   "row": 157,
+   "list_name": "Chaleco Softshell negro-azul",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Chaleco Soft Shell",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 53856,
+    "10": 51163,
+    "20": 48605,
+    "50": 46175
+   },
+   "con_iva": {
+    "5": 65166,
+    "10": 61907,
+    "20": 58812,
+    "50": 55871
+   }
+  },
+  {
+   "key": "nuevo-chaleco-soft-shell-mujer-aura",
+   "row": 158,
+   "list_name": "Chaleco DAMA Softshell Celeste-violeta-negro- azul Francia",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Chaleco Soft Shell mujer Aura",
+   "is_new": true,
+   "note": "La lista dice «Chaleco DAMA Softshell».",
+   "sin_iva": {
+    "5": 48552,
+    "10": 46124,
+    "20": 43818,
+    "50": 41627
+   },
+   "con_iva": {
+    "5": 58748,
+    "10": 55811,
+    "20": 53020,
+    "50": 50369
+   }
+  },
+  {
+   "key": "nuevo-campera-soft-shell-mujer-aura",
+   "row": 159,
+   "list_name": "Campera Softshell Aura mujer azul-negra-lila-turquesa",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Campera Soft Shell mujer Aura",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 54060,
+    "10": 51357,
+    "20": 48789,
+    "50": 46350
+   },
+   "con_iva": {
+    "5": 65413,
+    "10": 62142,
+    "20": 59035,
+    "50": 56083
+   }
+  },
+  {
+   "key": "nuevo-campera-cire",
+   "row": 160,
+   "list_name": "Campera MADRYN CIRE negra-azul",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Campera Cire",
+   "is_new": true,
+   "note": "La lista dice «Campera MADRYN CIRE».",
+   "sin_iva": {
+    "5": 56865,
+    "10": 54022,
+    "20": 51321,
+    "50": 48755
+   },
+   "con_iva": {
+    "5": 68807,
+    "10": 65366,
+    "20": 62098,
+    "50": 58993
+   }
+  },
+  {
+   "key": "nuevo-rompeviento-embalse",
+   "row": 161,
+   "list_name": "Rompeviento EMBALSE combinado con negro/ Azul Francia- Beig- gris- rojo- rosa",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Rompeviento Embalse",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 26350,
+    "10": 25033,
+    "20": 23781,
+    "50": 22592
+   },
+   "con_iva": {
+    "5": 31884,
+    "10": 30289,
+    "20": 28775,
+    "50": 27336
+   }
+  },
+  {
+   "key": "nuevo-rompeviento-esquel",
+   "row": 162,
+   "list_name": "Rompeviento ESQUEL Negro",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Rompeviento Esquel",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 26843,
+    "10": 25501,
+    "20": 24226,
+    "50": 23015
+   },
+   "con_iva": {
+    "5": 32480,
+    "10": 30856,
+    "20": 29313,
+    "50": 27848
+   }
+  },
+  {
+   "key": "nuevo-rompeviento-bagual",
+   "row": 163,
+   "list_name": "Rompeviento BAGUAL Negro con reflectivo",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Rompeviento Bagual",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 48926,
+    "10": 46480,
+    "20": 44156,
+    "50": 41948
+   },
+   "con_iva": {
+    "5": 59200,
+    "10": 56240,
+    "20": 53428,
+    "50": 50757
+   }
+  },
+  {
+   "key": "nuevo-chaleco-cire",
+   "row": 164,
+   "list_name": "Chaleco CIRE azul-negro",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Chaleco Cire",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 44132,
+    "10": 41925,
+    "20": 39829,
+    "50": 37838
+   },
+   "con_iva": {
+    "5": 53400,
+    "10": 50730,
+    "20": 48193,
+    "50": 45784
+   }
+  },
+  {
+   "key": "nuevo-pantalon-de-trabajo-clasico",
+   "row": 165,
+   "list_name": "Pantalon trabajo clasico gabardina 8onz Beig-azulino-azul marino-naranja",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Pantalón de trabajo clásico",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 30658,
+    "10": 29125,
+    "20": 27669,
+    "50": 26285
+   },
+   "con_iva": {
+    "5": 37096,
+    "10": 35241,
+    "20": 33479,
+    "50": 31805
+   }
+  },
+  {
+   "key": "nuevo-pantalon-de-trabajo-cargo-reforzado",
+   "row": 169,
+   "list_name": "Pantalon cargo reforzado tipo CAZADOR gabardina 8onz Azul-negro-marron",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Pantalón de trabajo cargo reforzado",
+   "is_new": true,
+   "note": "La lista dice «Pantalón cargo reforzado tipo CAZADOR».",
+   "sin_iva": {
+    "5": 39501,
+    "10": 37526,
+    "20": 35650,
+    "50": 33867
+   },
+   "con_iva": {
+    "5": 47796,
+    "10": 45407,
+    "20": 43136,
+    "50": 40979
+   }
+  },
+  {
+   "key": "nuevo-bermuda-cargo",
+   "row": 170,
+   "list_name": "Bermuda cargo gabardina liviana Negra- Beig-crema-verde-azul",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Bermuda cargo",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 33259,
+    "10": 31596,
+    "20": 30016,
+    "50": 28515
+   },
+   "con_iva": {
+    "5": 40243,
+    "10": 38231,
+    "20": 36319,
+    "50": 34503
+   }
+  },
+  {
+   "key": "nuevo-camisa-de-trabajo",
+   "row": 171,
+   "list_name": "Camisa trabajo Beige-azulino-azul marino-naranja",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Camisa de trabajo",
+   "is_new": true,
+   "note": "La lista dice «Camisa trabajo» (Guadal).",
+   "sin_iva": {
+    "5": 30658,
+    "10": 29125,
+    "20": 27669,
+    "50": 26285
+   },
+   "con_iva": {
+    "5": 37096,
+    "10": 35241,
+    "20": 33479,
+    "50": 31805
+   }
+  },
+  {
+   "key": "nuevo-camisa-de-jean-de-trabajo",
+   "row": 172,
+   "list_name": "Camisa Jean azul, 2 bolsillos con tapa, T38 al 54",
+   "supplier": "Guadal",
+   "sku": "",
+   "name": "Camisa de jean de trabajo",
+   "is_new": true,
+   "note": "",
+   "sin_iva": {
+    "5": 39355,
+    "10": 37387,
+    "20": 35518,
+    "50": 33742
+   },
+   "con_iva": {
+    "5": 47620,
+    "10": 45239,
+    "20": 42977,
+    "50": 40828
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "row": 12,
+   "name": "Buzo canguro T. Especial",
+   "reason": "Sin precio en la lista."
+  },
+  {
+   "row": 14,
+   "name": "Buzo frisado cuello redondo T.E",
+   "reason": "Sin precio en la lista."
+  },
+  {
+   "row": 16,
+   "name": "Campera Micro polar Unisex T.E",
+   "reason": "Sin precio en la lista."
+  },
+  {
+   "row": 21,
+   "name": "Pantalon Jeans recto hombre semi Elastizado/ rigido T.E",
+   "reason": "Sin precio en la lista."
+  },
+  {
+   "row": 83,
+   "name": "Gorra",
+   "reason": "«Gorra» genérica: no se sabe a qué producto corresponde."
+  },
+  {
+   "row": 152,
+   "name": "Chaleco Trucker Azul-blanco-negro",
+   "reason": "Ya hay un «Chaleco Trucker» (UNI-P128) y toma el precio de la fila 142 (Full Complement)."
+  },
+  {
+   "row": 155,
+   "name": "Mameluco gabardina 8onz Azul marino",
+   "reason": "Sin precio en la lista."
+  },
+  {
+   "row": 166,
+   "name": "Pantalon de trabajo cargo gabardina 8onz Beig-azul marino-negro",
+   "reason": "«Pantalón de trabajo cargo gabardina 8 oz» (Guadal): el «Pantalón cargo de trabajo rígido» (UNI-P032) toma la fila 32 (Resero). Si es otro producto, avisar."
+  },
+  {
+   "row": 167,
+   "name": "Pantalon cargo elastizado en gabardina , botamanga velcro azul-marron-negro-verde",
+   "reason": "Sin precio en la lista."
+  },
+  {
+   "row": 168,
+   "name": "Pantalon cargo Ripstop , antidesgarro azul-negro",
+   "reason": "Sin precio en la lista."
+  },
+  {
+   "row": 173,
+   "name": "Pantalon jean Denim 13onz Azul T38 al 50",
+   "reason": "El precio de la lista ($1.700) está mal: el costo es $22.230. No se cargó."
+  }
+ ]
+}

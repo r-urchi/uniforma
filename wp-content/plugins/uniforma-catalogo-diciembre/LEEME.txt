@@ -1,0 +1,35 @@
+UNIFORMA · CATÁLOGO DICIEMBRE · v1.0.0 (03/12/2026)
+
+QUÉ HACE
+1. PRECIOS: carga X5/X10/X20/X50 de «Precios de venta - Hoja 1» en 159 asignaciones (productos existentes y
+   los creados con «Alta de productos UNIFORMA»). Redondea al peso. Pone el precio de todas las variaciones
+   = X5. Se elige la columna: SIN IVA (misma escala que hoy tiene la web, por defecto) o CON IVA.
+   No se cargan 11 filas (sin precio, «Gorra» genérica, duplicado Chaleco Trucker Guadal, cargo 8 oz Guadal y el
+   Pantalón jean Denim con precio $1.700 mal calculado): ver la lista en la pantalla.
+2. FOTOS: 188 fotos nuevas (fondo beige, WebP) de los 9 catálogos «Catálogos para web Uniforma» → 136 productos.
+   Reemplazan a las de octubre/noviembre del mismo color y pasan a ser la imagen principal.
+   Agrega colores que muestran las fotos y la ficha no tenía (con la función del ERP, sin tocar precios):
+   Chomba piqué (Verde, Beige), Chomba piqué dama (Bordó), Remera 24/1 (Blanco), Remera oversize (Azul petróleo),
+   Buzo canguro (Verde), Jean recto mujer (Celeste localizado), Calzado antideslizante (Gris), Bombacha de campo
+   (Marron), Ambo clásico (Azul, Celeste, Verde Acqua), Runa (Coral, Celeste, Azul), Amba (Blanco, Negro,
+   Violeta, Celeste).
+CONTENIDO.csv: cada foto (producto, color, catálogo y página). PENDIENTES.csv: fotos que no se usaron y por qué.
+
+ORDEN
+0. Respaldo (deploy.sh exporta la base).
+1. «Alta de productos UNIFORMA» 1.2.0: Revisar > Crear seleccionados.
+2. Este plugin: WooCommerce > Catálogo diciembre UNIFORMA > Revisar precios > Cargar precios.
+3. Revisar coincidencias de fotos > Iniciar / reanudar carga (pestaña abierta).
+4. Purgar LiteSpeed Cache. Desactivar y borrar este plugin y los de octubre/noviembre.
+Ya NO hace falta correr «Fotos de noviembre»: estas fotos cubren las mismas prendas.
+
+DECISIONES A REVISAR
+- Columna de precios: sin IVA por defecto. Algunos cambios grandes respecto de hoy: Buzo cuello redondo
+  36.000 → 52.200, Pantalón elastizado mujer 45.000 → 22.800, Pantalón cargo rígido 55.000 → 35.100.
+- «Pantalón trabajo» (Resero) → Pantalón de trabajo de gabardina 8 oz (UNI-P103); «Camisa de trabajo» (Resero) →
+  Camisa de trabajo Grafa (UNI-P036). Jeans recto «semi elastizado/rígido» → semirrígido y elastizado.
+- Comercio: jeans de mujer y hombre asignados por forma/lavado; p.15 (curvy) va como foto extra sin color.
+- Salud: modelos identificados por los colores de cada ficha (Clásico p.1-9, Runa p.10-19, Amba p.20-31,
+  Mao p.38-42, Milo p.61-64, líneas hombre p.43-52 como fotos extra).
+- Todas las fotos de catálogo reemplazan también frente+espalda de octubre del mismo color (para que la web
+  quede uniforme con el fondo nuevo).
